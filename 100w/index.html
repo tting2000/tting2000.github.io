@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>存到 100 萬試算表｜@tting.2000</title>
+<meta name="claude:search" content="A one-page mobile savings calculator in Traditional Chinese with a dark plum background and rose-gold accents. The reader enters monthly salary, savings rate, current savings and an assumed return, and sees how many years it takes to reach one million, with bars comparing savings rates, a summary table, and a green button to add a LINE account for a free beginner course.">
+
+<meta property="og:title" content="存到 100 萬試算表｜@tting.2000">
+<meta property="og:description" content="輸入月薪和存幾成，算出你存到第一個 100 萬要幾年">
+<meta name="theme-color" content="#120B0E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120B0E;--card:#1C1216;--card2:#24171C;--line:#3A2830;--rose:#D9A08F;--rose2:#F0C6B6;--gold:#E8C9A8;--tx:#F6ECE8;--mute:#B89A95;--dim:#80676A;--ln:#06C755}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:#09060A;color:var(--tx);overflow-x:clip}
+.app{max-width:480px;margin:0 auto;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,rgba(150,70,90,.32),rgba(18,11,14,0) 55%),var(--bg);box-shadow:0 0 60px rgba(0,0,0,.6)}
+.num{font-family:Montserrat,"Noto Sans TC",sans-serif;font-weight:700}
+button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--rose2);outline-offset:2px}
+header{padding:22px 22px 8px;text-align:center}
+.top{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);font-weight:700}
+.top b{color:var(--tx)}
+.tag{margin-top:28px;font-family:Montserrat;font-size:12px;letter-spacing:.45em;color:var(--rose)}
+.big{font-family:"Noto Serif TC",serif;font-weight:900;font-size:64px;line-height:1.05;margin-top:8px;background:linear-gradient(180deg,#FBE3D8,#D9A08F 60%,#A86B5E);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-family:"Noto Serif TC",serif;font-size:26px;font-weight:900;margin-top:6px;letter-spacing:.04em}
+.lead{font-size:15px;line-height:1.75;color:var(--mute);margin-top:10px}
+.pad{padding:12px 16px 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 18px;margin-bottom:14px}
+.ch{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.ch b{font-size:18px;font-weight:900}
+.ch span{font-size:12px;color:var(--dim);font-weight:700}
+.f{margin-bottom:16px}
+.f label{display:block;font-size:14px;color:var(--mute);font-weight:700;margin-bottom:8px}
+.in{display:flex;align-items:center;gap:8px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.in input{flex:1;background:none;border:0;color:var(--tx);font:700 22px Montserrat,sans-serif;width:100%}
+.in input:focus{outline:none}
+.in span{color:var(--mute);font-size:14px}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.seg button{background:var(--card2);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:10px 0;font-weight:700;font-size:15px}
+.seg button.on{background:linear-gradient(180deg,#E8B3A2,#C98576);color:#2A1218;border-color:transparent}
+.hint{font-size:12px;color:var(--dim);margin-top:6px;line-height:1.6}
+.out{background:linear-gradient(160deg,#2C1A21,#1C1216);border:1px solid #5A3A42;border-radius:18px;padding:20px 16px;text-align:center;margin-top:6px}
+.out .l{font-size:14px;color:var(--mute);font-weight:700}
+.out .y{font-family:"Noto Serif TC",serif;font-size:54px;font-weight:900;color:var(--rose2);line-height:1.15;margin-top:4px}
+.out .y small{font-size:22px;margin-left:4px}
+.out .s{font-size:14px;color:var(--mute);margin-top:6px;line-height:1.7}
+.out .s b{color:var(--tx)}
+.rows{margin-top:14px;display:grid;gap:8px}
+.row{display:grid;grid-template-columns:76px 1fr 58px;align-items:center;gap:10px;font-size:14px}
+.row .n{color:var(--mute);font-weight:700}
+.row .bar{height:12px;background:#2A1C21;border-radius:8px;overflow:hidden}
+.row .bar i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,#A86B5E,#F0C6B6);transition:width .6s}
+.row .v{text-align:right;font-family:Montserrat;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:10px 6px;text-align:center;border-bottom:1px solid var(--line)}
+th{color:var(--dim);font-weight:700;font-size:12px}
+td:first-child{text-align:left;color:var(--mute);font-weight:700}
+tr.hl td{color:var(--rose2);font-weight:900}
+.small{font-size:12px;color:var(--dim);line-height:1.7;margin-top:12px}
+.note{border-left:3px solid var(--rose);padding:4px 0 4px 14px;margin:6px 4px 18px}
+.note .t{font-family:Montserrat;font-size:12px;letter-spacing:.3em;color:var(--rose)}
+.note p{font-size:15px;line-height:1.8;margin-top:6px}
+.who{display:flex;gap:14px;align-items:center}
+.av{width:56px;height:56px;border-radius:50%;flex:none;background:linear-gradient(160deg,#F0C6B6,#A86B5E);display:grid;place-items:center;font:900 22px Montserrat;color:#2A1218}
+.who b{font-size:16px}.who span{display:block;font-size:12px;color:var(--dim);margin-top:2px}.who p{font-size:13px;color:var(--mute);margin-top:6px;line-height:1.6}
+.gift{background:linear-gradient(170deg,#2E1B22,#1A1014);border:1px solid #5A3A42;border-radius:22px;padding:24px 18px;margin-bottom:14px}
+.gift .k{font-family:Montserrat;font-size:12px;letter-spacing:.35em;color:var(--rose)}
+.gift h3{font-family:"Noto Serif TC",serif;font-size:24px;font-weight:900;margin-top:8px;line-height:1.4}
+.gift h3 em{font-style:normal;color:var(--rose2)}
+.gift .s{font-size:14px;color:var(--mute);line-height:1.75;margin-top:8px}
+.chk{margin-top:14px;display:grid;gap:8px}
+.chk div{font-size:14px;padding-left:24px;position:relative;line-height:1.6}
+.chk div:before{content:"";position:absolute;left:4px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--rose)}
+.steps{margin-top:16px;display:grid;gap:8px}
+.steps div{display:flex;gap:10px;align-items:center;font-size:14px;background:rgba(255,255,255,.03);border-radius:12px;padding:10px 12px}
+.steps b{width:24px;height:24px;border-radius:50%;background:var(--rose);color:#2A1218;display:grid;place-items:center;font:700 13px Montserrat;flex:none}
+.code{margin-top:12px;font-size:13px;color:var(--mute);text-align:center}
+.code b{color:var(--rose2);font-family:Montserrat;letter-spacing:.1em}
+.btn{display:block;margin-top:18px;background:var(--ln);color:#fff;text-align:center;text-decoration:none;font-weight:900;font-size:17px;border-radius:16px;padding:16px 0;box-shadow:0 8px 24px rgba(6,199,85,.25)}
+.risk{font-size:12px;color:var(--dim);line-height:1.7;margin-top:12px;text-align:center}
+footer{text-align:center;font-size:12px;color:var(--dim);line-height:1.8;padding:8px 20px 36px}
+</style>
+</head>
+<body>
+<div class="app">
+
+<header>
+  <div class="top"><b>@tting.2000</b><span>MONEY NOTE</span></div>
+  <div class="tag">存 錢 試 算</div>
+  <div class="big num">100萬</div>
+  <h1>存到第一個 100 萬要幾年</h1>
+  <p class="lead">輸入你的月薪和每個月存幾成，<br>馬上算出要存多久。</p>
+</header>
+
+<div class="pad">
+
+  <div class="card">
+    <div class="ch"><b>你的存錢計畫</b><span>數字可以自己改</span></div>
+    <div class="f">
+      <label for="sal">月薪（實際拿到的）</label>
+      <div class="in"><input id="sal" type="text" inputmode="numeric" value="35000" autocomplete="off"><span>元</span></div>
+    </div>
+    <div class="f">
+      <label>每個月存幾成</label>
+      <div class="seg" id="rate"><button data-v="10">1 成</button><button data-v="20">2 成</button><button data-v="30" class="on">3 成</button><button data-v="40">4 成</button></div>
+    </div>
+    <div class="f">
+      <label for="have">現在已經存了</label>
+      <div class="in"><input id="have" type="text" inputmode="numeric" value="0" autocomplete="off"><span>元</span></div>
+    </div>
+    <div class="f">
+      <label>存下來的錢放哪裡</label>
+      <div class="seg" id="ret"><button data-v="0" class="on">只存不動</button><button data-v="1.5">定存 1.5%</button><button data-v="3">年報酬 3%</button><button data-v="5">年報酬 5%</button></div>
+      <p class="hint">報酬率是假設值，用每月複利計算。實際投資會有漲跌，不保證。</p>
+    </div>
+
+    <div class="out">
+      <div class="l" id="ol">每個月存 10,500 元</div>
+      <div class="y num" id="oy">7.9<small>年</small></div>
+      <div class="s" id="os"></div>
+    </div>
+
+    <div class="rows" id="rows"></div>
+  </div>
+
+  <div class="card">
+    <div class="ch"><b>影片裡的三種存法</b><span>月薪 3 萬 5</span></div>
+    <table>
+      <thead><tr><th></th><th>每月存</th><th>只存不動</th><th>年報酬 5%</th></tr></thead>
+      <tbody>
+        <tr><td>存 1 成</td><td>3,500</td><td>23.8 年</td><td id="t1"></td></tr>
+        <tr><td>存 2 成</td><td>7,000</td><td>11.9 年</td><td id="t2"></td></tr>
+        <tr class="hl"><td>存 3 成</td><td>10,500</td><td>7.9 年</td><td>6.7 年</td></tr>
+      </tbody>
+    </table>
+    <p class="small">從 0 元開始存，目標 100 萬。年報酬 5% 為假設值，每月複利試算，不含稅與手續費。</p>
+  </div>
+
+  <div class="note"><div class="t">TING 的提醒</div><p>薪水入帳那天，先把要存的轉到另一個帳戶，剩下的才是這個月能花的。</p></div>
+
+  <div class="card who">
+    <div class="av">T</div>
+    <div><b>Ting</b><span>@tting.2000</span><p>[一句話介紹－待阿房確認]</p></div>
+  </div>
+
+  <div class="gift">
+    <div class="k">N E X T</div>
+    <h3>存到錢之後，<br>想學<em>加密貨幣</em>從哪裡開始</h3>
+    <p class="s">幣聖課的一階新手班完全免費，每天 10 分鐘線上學，有真人教官帶。</p>
+    <div class="chk">
+      <div>零基礎也能上，線上官網學習</div>
+      <div>每天 10 分鐘，真人教官陪同</div>
+      <div>每週一開班</div>
+    </div>
+    <div class="steps">
+      <div><b>1</b>點下面按鈕，加幣聖課官方 LINE</div>
+      <div><b>2</b>跟小助手說要報名一階新手班</div>
+      <div><b>3</b>報名時附上下面的推薦碼</div>
+    </div>
+    <div class="code">推薦碼：<b>[推薦碼－待填]</b></div>
+    <a class="btn" href="https://lin.ee/VYob3qT" target="_blank" rel="noopener">加 LINE 報名免費新手班</a>
+    <p class="risk">加密貨幣價格波動很大，可能虧損本金。先學清楚再決定要不要投入，只放你輸得起的錢。</p>
+  </div>
+
+</div>
+
+<footer>※ 數字為試算結果，報酬率為假設值，非投資建議<br>@tting.2000</footer>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const fmt=n=>Math.round(n).toLocaleString("zh-TW");
+const GOAL=1000000;
+let rate=30,ret=0;
+function months(pmt,pv,yr){
+  if(pv>=GOAL)return 0;
+  if(pmt<=0)return Infinity;
+  if(yr===0)return (GOAL-pv)/pmt;
+  const r=yr/100/12;
+  // FV = pv(1+r)^n + pmt((1+r)^n-1)/r  → 解 n
+  return Math.log((GOAL*r+pmt)/(pv*r+pmt))/Math.log(1+r);
+}
+const yrs=m=>m===Infinity?"—":(Math.round(m/12*10)/10).toFixed(1);
+function calc(){
+  const sal=parseInt(($("sal").value||"").replace(/[^\d]/g,""),10)||0;
+  const have=parseInt(($("have").value||"").replace(/[^\d]/g,""),10)||0;
+  const pmt=sal*rate/100;
+  const m=months(pmt,have,ret);
+  $("ol").textContent=`每個月存 ${fmt(pmt)} 元`;
+  $("oy").innerHTML=m===Infinity?"—":`${yrs(m)}<small>年</small>`;
+  const day=Math.round(pmt/30);
+  const sv=ret?`，放在年報酬 ${ret}% 的地方`:"，只存不動";
+  $("os").innerHTML=m===0?"你已經存到 100 萬了":`大約 <b>${Math.ceil(m)} 個月</b>${sv}<br>等於一天先留下約 <b>${fmt(day)} 元</b>`;
+  const opts=[10,20,30,40].map(p=>[p,months(sal*p/100,have,ret)]);
+  const mx=Math.max(...opts.map(o=>o[1]===Infinity?0:o[1]),1);
+  $("rows").innerHTML=opts.map(([p,mm])=>`<div class="row"><div class="n">存 ${p/10} 成</div><div class="bar"><i style="width:${mm===Infinity?0:mm/mx*100}%"></i></div><div class="v">${yrs(mm)} 年</div></div>`).join("");
+  document.querySelectorAll("#rate button").forEach(b=>b.classList.toggle("on",+b.dataset.v===rate));
+  document.querySelectorAll("#ret button").forEach(b=>b.classList.toggle("on",+b.dataset.v===ret));
+}
+["sal","have"].forEach(id=>$(id).addEventListener("input",()=>{const d=$(id).value.replace(/[^\d]/g,"").slice(0,8);$(id).value=d?(+d).toLocaleString("zh-TW"):"";calc()}));
+document.querySelectorAll("#rate button").forEach(b=>b.onclick=()=>{rate=+b.dataset.v;calc()});
+document.querySelectorAll("#ret button").forEach(b=>b.onclick=()=>{ret=+b.dataset.v;calc()});
+$("t1").textContent=yrs(months(3500,0,5))+" 年";
+$("t2").textContent=yrs(months(7000,0,5))+" 年";
+calc();
+}
+</script>
+</body>
+</html>
