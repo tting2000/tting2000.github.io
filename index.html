@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ting｜幣圈新手助教</title>
+<meta property="og:title" content="Ting｜幣圈新手助教">
+<meta property="og:description" content="免費新手課：4 天、每天約 10 分鐘，從 0 看懂 K 線。">
+<meta name="theme-color" content="#120E0F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120E0F;--card:#1C1617;--line:#3A2E2F;--rose:#D9A08F;--rose2:#F0C9B8;--ink:#F6EEEA;--mute:#A8968F;--dim:#6F625D}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif;line-height:1.6}
+.app{max-width:480px;margin:0 auto;padding:0 0 40px;background:radial-gradient(ellipse at 50% 0%,rgba(217,160,143,.18),rgba(18,14,15,0) 55%)}
+header{padding:48px 24px 28px;text-align:center}
+.av{width:108px;height:108px;border-radius:50%;margin:0 auto 16px;display:block;object-fit:cover;border:3px solid var(--rose);box-shadow:0 0 0 6px rgba(217,160,143,.15)}
+h1{font-size:26px;font-weight:900;letter-spacing:.04em}
+.role{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;color:var(--rose2);border:1px solid var(--rose);border-radius:20px;padding:2px 14px}
+.lead{margin-top:16px;font-size:15px;color:var(--mute)}
+.pad{padding:0 18px}
+.btn{display:block;text-align:center;border-radius:16px;padding:16px;font-size:17px;font-weight:900;text-decoration:none;margin-top:12px}
+.main{background:linear-gradient(135deg,var(--rose2),var(--rose));color:var(--bg)}
+.main small{display:block;font-size:12px;font-weight:700;opacity:.75}
+.sub{border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.card{overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin-top:18px}
+.card h2{font-size:18px;font-weight:900;margin-bottom:12px}
+.card h2 em{font-style:normal;color:var(--rose2)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:13px;font-weight:700;color:var(--rose2);background:rgba(217,160,143,.1);border-radius:10px;padding:4px 10px}
+.day{display:flex;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.day:first-of-type{border:0}
+.day b{font-family:Montserrat;color:var(--rose);font-size:14px;flex:none;width:48px}
+.day p{font-size:15px}
+.ok{font-size:15px;padding:6px 0}
+.ok i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--rose);margin:0 10px 2px 2px}
+details{border-top:1px solid var(--line);padding:12px 0}
+details:first-of-type{border:0}
+summary{font-weight:700;font-size:15px;cursor:pointer;list-style:none}
+summary::after{content:"＋";float:right;color:var(--rose)}
+details[open] summary::after{content:"－"}
+details p{font-size:14px;color:var(--mute);margin-top:8px}
+footer{margin-top:28px;padding:0 24px;text-align:center;font-size:12px;color:var(--dim);line-height:1.8}
+.lbl{display:inline-block;font-size:12px;font-weight:700;color:var(--bg);background:var(--rose2);border-radius:8px;padding:2px 10px;margin-bottom:10px}
+.news{display:flex;gap:14px;align-items:center}
+.news img{width:42%;border-radius:10px;flex:none}
+.news p{font-size:14px;color:var(--mute)}
+.news b{display:block;color:var(--ink);font-size:16px;margin-bottom:6px}
+.gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 6px}
+.gal figure{flex:none;width:78%;scroll-snap-align:center}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;display:block}
+.gal figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.wide img{aspect-ratio:4/3}
+.step{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.step:first-of-type{border:0}
+.step span{flex:none;width:28px;height:28px;border-radius:50%;background:rgba(217,160,143,.15);color:var(--rose2);font-family:Montserrat;font-size:13px;display:flex;align-items:center;justify-content:center}
+.step.on span{background:var(--rose);color:var(--bg)}
+.step p{font-size:15px}.step small{display:block;font-size:13px;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+  <img class="av" src="img/avatar.jpg" alt="Ting">
+  <h1>Ting</h1>
+  <div class="role">幣圈新手助教</div>
+  <p class="lead">陪你從 0 開始學投資，<br>看懂 K 線、少踩坑。</p>
+</header>
+<div class="pad">
+  <a class="btn main" href="https://lin.ee/qcVpKKg" id="lineBtn">加官方 LINE，領免費新手課<small>每週一開班・名額由小助手安排</small></a>
+  <a class="btn sub" href="#k">K 線小教室</a>
+  <a class="btn sub" href="#faq">常見問題</a>
+
+  <div class="card">
+    <h2>免費新手課是<em>什麼</em></h2>
+    <div class="tags"><span>完全免費</span><span>4 天</span><span>每天約 10 分鐘</span><span>線上看</span><span>真人教官陪同</span></div>
+  </div>
+
+  <div class="card" id="k">
+    <h2>4 天<em>學什麼</em></h2>
+    <div class="day"><b>DAY 1</b><p>幣圈入門、怎麼準備資金、怎麼防詐騙</p></div>
+    <div class="day"><b>DAY 2</b><p>看懂 K 棒和價格，學會用看盤軟體</p></div>
+    <div class="day"><b>DAY 3</b><p>買進人生第一顆比特幣（現貨）</p></div>
+    <div class="day"><b>DAY 4</b><p>合約是什麼，還有風險怎麼控管</p></div>
+  </div>
+
+
+  <div class="card">
+    <div class="lbl">媒體報導</div>
+    <div class="news"><img src="img/news.jpg" alt="經濟日報報導"><p><b>虛擬資產法制化<br>投資人掀學習潮</b>經濟日報 2026/7/17 C6 版，報導學院用免費教育帶新手入門。</p></div>
+  </div>
+
+  <div class="card">
+    <div class="lbl">課堂現場</div>
+    <h2>學院線下課<em>長這樣</em></h2>
+    <div class="gal">
+      <figure class="wide"><img src="img/class0.jpg" alt=""><figcaption>線下大型課程</figcaption></figure>
+      <figure><img src="img/class2.jpg" alt=""><figcaption>分組實作，教官在旁邊帶</figcaption></figure>
+      <figure><img src="img/class1.jpg" alt=""><figcaption>題庫班現場</figcaption></figure>
+      <figure><img src="img/class3.jpg" alt=""><figcaption>老師現場講解</figcaption></figure>
+      <figure><img src="img/class5.jpg" alt=""><figcaption>一桌一桌看盤討論</figcaption></figure>
+      <figure><img src="img/class4.jpg" alt=""><figcaption>同學一起上課</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>學習<em>路線</em></h2>
+    <div class="step on"><span>1</span><p>一階新手班<small>免費，4 天，從 0 開始</small></p></div>
+    <div class="step"><span>2</span><p>二階實戰班<small>學指標、看進場條件、風險控管</small></p></div>
+    <div class="step"><span>3</span><p>題庫班<small>線上、線下大量練習看盤</small></p></div>
+    <div class="step"><span>4</span><p>私教班<small>小班制，一對一調整</small></p></div>
+    <p style="font-size:13px;color:var(--mute);margin-top:10px">先上完新手班再決定要不要往下走，不想繼續也沒關係。</p>
+  </div>
+
+  <div class="card">
+    <h2>適合<em>誰</em></h2>
+    <p class="ok"><i></i>完全沒碰過加密貨幣的新手</p>
+    <p class="ok"><i></i>想學投資、慢慢打造第二份收入的人</p>
+    <p class="ok"><i></i>年滿 18 歲（交易所都要成年才能開戶）</p>
+  </div>
+
+  <div class="card" id="faq">
+    <h2>常見<em>問題</em></h2>
+    <details><summary>新手課要錢嗎？</summary><p>不用，新手課完全免費。</p></details>
+    <details><summary>未成年可以參加嗎？</summary><p>不行。交易所開戶都要年滿 18 歲，未成年沒辦法用。</p></details>
+    <details><summary>上課前要準備什麼？</summary><p>台幣交易所帳號（完成身分驗證）和看盤軟體帳號。加 LINE 之後，小助手會一步一步帶你。</p></details>
+    <details><summary>Ting 會私訊叫我投錢嗎？</summary><p>不會。Ting 不會主動私訊要你匯款或代操，有疑問一律在官方 LINE 問。</p></details>
+  </div>
+  <a class="btn main" href="https://lin.ee/qcVpKKg">加官方 LINE，領免費新手課<small>小助手會一步一步帶你</small></a>
+</div>
+<footer>加密貨幣價格波動大，可能虧損本金。<br>內容為教學分享，非投資建議。<br>Ting｜幣圈新手助教</footer>
+</div>
+</body>
+</html>
