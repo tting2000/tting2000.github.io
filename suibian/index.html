@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>你是哪種另一半｜Ting</title><meta property="og:title" content="你是哪種另一半｜Ting"><meta name="theme-color" content="#120E0F">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>:root{--bg:#120E0F;--card:#1C1617;--line:#3A2E2F;--rose:#D9A08F;--rose2:#F0C9B8;--ink:#F6EEEA;--mute:#A8968F;--dim:#6F625D}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif;line-height:1.6}
+.app{max-width:480px;margin:0 auto;padding:0 18px 40px;background:radial-gradient(ellipse at 50% 0%,rgba(217,160,143,.18),rgba(18,14,15,0) 55%)}
+header{padding:36px 6px 18px;text-align:center}
+.who{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;color:var(--mute)}
+.who img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid var(--rose)}
+h1{font-size:25px;font-weight:900;margin-top:16px;line-height:1.4}
+h1 em{font-style:normal;color:var(--rose2)}
+.lead{margin-top:10px;font-size:14px;color:var(--mute)}
+.bar{height:4px;background:var(--line);border-radius:4px;margin:18px 0 6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--rose),var(--rose2));transition:width .3s}
+.step{font-size:12px;color:var(--dim);text-align:right}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:14px}
+.q{font-size:18px;font-weight:900;margin-bottom:14px}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px;font:inherit;font-size:15px;cursor:pointer}
+.opt b{flex:none;width:28px;height:28px;border-radius:50%;background:rgba(217,160,143,.15);color:var(--rose2);display:flex;align-items:center;justify-content:center;font-size:13px}
+.opt:active,.opt.on{border-color:var(--rose);background:rgba(217,160,143,.08)}
+.res{display:none}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--bg);background:var(--rose2);border-radius:8px;padding:2px 10px}
+.res h2{font-size:24px;font-weight:900;margin:10px 0 8px}
+.res p{font-size:15px;color:var(--ink);margin-top:8px}
+.res .tip{color:var(--mute);font-size:14px}
+.btn{display:block;text-align:center;border-radius:16px;padding:16px;font-size:17px;font-weight:900;text-decoration:none;margin-top:16px;background:linear-gradient(135deg,var(--rose2),var(--rose));color:var(--bg)}
+.btn small{display:block;font-size:12px;font-weight:700;opacity:.75}
+.again{display:block;margin:14px auto 0;background:none;border:0;color:var(--mute);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer}
+footer{margin-top:26px;text-align:center;font-size:12px;color:var(--dim);line-height:1.8}</style></head><body><div class="app">
+<header><div class="who"><img src="../img/avatar-ig3.jpg" alt="">Ting｜幣圈新手助教</div><h1>她說「隨便」的時候<br>你是<em>哪種另一半</em></h1><p class="lead">3 題，10 秒看結果</p></header>
+<div class="bar"><i id="bar"></i></div><div class="step" id="step"></div>
+<div id="quiz"></div>
+<div class="card res" id="res"><span class="tag">你的結果</span><h2 id="rt"></h2><div id="rb"></div>
+<a class="btn" href="https://lin.ee/qcVpKKg">想多懂一點錢的事？加官方 LINE<small>免費新手課・4 天・每天約 10 分鐘</small></a>
+<button class="again" onclick="start()">再測一次</button></div>
+<footer>測驗結果僅供娛樂參考<br>Ting｜幣圈新手助教 @hst66__</footer>
+</div><script>
+const QS=[{"q":"約會吃什麼，你通常怎麼決定","o":["我直接訂好","問她想吃什麼","給她兩個選項","看當下心情"]},{"q":"第一次約會，誰付錢","o":["我付，這是基本","先問她想怎麼分","我付，下次她請喝飲料","看情況，沒有固定"]},{"q":"紀念日你會怎麼過","o":["提早一個月就安排好","問她想要什麼","準備兩個方案讓她挑","當天想到什麼就做什麼"]}];const TYPES=[{"n":"A 安排型","b":["你會把事情先想好，她跟你在一起很安心。","她說「隨便」的時候，通常是在等你帶路。","記得偶爾問一句「這家可以嗎」，讓她也有參與感。"]},{"n":"B 尊重型","b":["你很在意她的感受，凡事先問她。","她回「隨便」的時候，其實是不想再做決定了。","直接給兩個選項，她會省事很多。"]},{"n":"C 默契型","b":["最受歡迎的做法：她不用想，又有得選。","你懂得在主導和尊重之間拿捏。","再加一點她上次提過的小細節，分數更高。"]},{"n":"D 隨興型","b":["跟你相處很自在，沒有壓力。","她說「隨便」，你也真的隨便，有時會卡住。","重要的日子還是先訂好，她會記得。"]}];
+let i=0,ans=[];
+function start(){i=0;ans=[];document.getElementById('res').style.display='none';show();}
+function show(){const q=QS[i];document.getElementById('bar').style.width=(i/QS.length*100)+'%';document.getElementById('step').textContent=(i+1)+' / '+QS.length;
+document.getElementById('quiz').innerHTML='<div class="card"><div class="q">'+q.q+'</div>'+q.o.map((o,k)=>'<button class="opt" onclick="pickOpt('+k+')"><b>'+'ABCD'[k]+'</b>'+o+'</button>').join('')+'</div>';}
+function pickOpt(k){ans.push(k);i++;if(i<QS.length)show();else done();}
+function result(){const c=[0,0,0,0];ans.forEach(a=>c[a]++);let m=ans[0];c.forEach((v,k)=>{if(v>c[m])m=k});return m;}
+function done(){document.getElementById('bar').style.width='100%';document.getElementById('step').textContent='完成';document.getElementById('quiz').innerHTML='';
+const t=TYPES[result()];document.getElementById('rt').textContent=t.n;document.getElementById('rb').innerHTML=t.b.map((x,j)=>'<p'+(j==t.b.length-1?' class="tip"':'')+'>'+x+'</p>').join('');
+const r=document.getElementById('res');r.style.display='block';r.scrollIntoView({behavior:'smooth'});}
+const pre=new URLSearchParams(location.search).get('a');start();
+</script></body></html>
