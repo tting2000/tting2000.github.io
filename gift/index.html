@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>你是哪種送禮的人｜Ting</title><meta property="og:title" content="你是哪種送禮的人｜Ting"><meta name="theme-color" content="#FBF6EA">
+<title>從送禮的方式看你的戀愛性格｜Ting</title><meta property="og:title" content="從送禮的方式看你的戀愛性格｜Ting"><meta name="theme-color" content="#FBF6EA">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>:root{--bg:#FBF6EA;--card:#FBE4E2;--ink:#4A2C1A;--mute:#866A5B;--rose:#B95468;--line:#EFCFCD}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -23,22 +23,77 @@ h3{font-size:15px;font-weight:700;margin-top:18px}
 .note{background:var(--bg);border-radius:14px;padding:14px 16px;margin-top:10px;font-size:15px;white-space:pre-line}
 .copy{margin-top:10px;background:none;border:1px solid var(--rose);color:var(--rose);border-radius:12px;padding:9px 16px;font:inherit;font-size:14px;cursor:pointer}
 .btn{display:block;text-align:center;border-radius:16px;padding:15px;font-size:16px;font-weight:700;text-decoration:none;margin-top:20px;background:var(--rose);color:#fff}
+#quiz .opt{margin-top:10px}
+.bar{height:4px;background:var(--line);border-radius:4px;margin:14px 0 6px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--rose);transition:width .3s}
+.step{font-size:12px;color:var(--mute);text-align:right}
+.q{font-size:18px;font-weight:700;margin:10px 0 4px}
+.kick{font-size:13px;color:var(--mute);text-align:center}
+#res h2{font-size:27px;text-align:center;margin-top:2px}
+.one{text-align:center;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:14px}.tags span{background:var(--card);color:var(--rose);border-radius:20px;padding:4px 14px;font-size:14px}
+.tr{display:grid;grid-template-columns:64px 1fr 24px;gap:10px;align-items:center;font-size:14px;margin-top:10px}.tr div{height:8px;background:var(--card);border-radius:8px;overflow:hidden}.tr i{display:block;height:100%;background:var(--rose);border-radius:8px}.tr em{font-style:normal;color:var(--mute);text-align:right}
+.tabs{display:flex;gap:8px;margin-top:10px}.tabs button{flex:1;background:none;border:1px solid var(--line);border-radius:12px;padding:9px 0;font:inherit;font-size:14px;color:var(--mute);cursor:pointer}.tabs .on{background:var(--rose);border-color:var(--rose);color:#fff}
+.again{display:block;margin:14px auto 0;background:none;border:0;color:var(--mute);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer}
 footer{margin-top:24px;text-align:center;font-size:12px;color:var(--mute);line-height:1.8}</style></head><body><div class="app">
-<header><div class="who"><img src="../img/avatar-ig3.jpg" alt="">Ting｜幣圈新手助教</div><h1>送她禮物<br>你通常<em>怎麼挑</em></h1><p class="lead">點你的答案，看完整解析</p></header>
-<div id="opts"></div>
-<div class="card" id="res"><h2 id="t"></h2><p id="a"></p><h3>她收到的感覺</h3><p id="b"></p><h3>這次可以這樣做</h3><p id="c"></p>
-<h3>卡片可以這樣寫</h3><div class="note" id="n"></div><button class="copy" id="cp">複製這段</button>
-<a class="btn" href="https://tting2000.github.io/">點擊更了解 Ting</a></div>
-<footer>內容僅供參考，每個人喜歡的都不一樣<br>Ting｜幣圈新手助教 @hst66__</footer>
+<header><div class="who"><img src="../img/avatar-ig3.jpg" alt="">Ting｜幣圈新手助教</div><h1>從送禮的方式<br>看你的<em>戀愛性格</em></h1><p class="lead">4 題，看你是哪一型</p></header>
+<div id="quiz"><div class="bar"><i id="bar"></i></div><div class="step" id="step"></div><div class="q" id="q"></div><div id="opts"></div></div>
+<div class="card" id="res"><p class="kick">你的戀愛性格是</p><h2 id="t"></h2><p class="one" id="one"></p><div class="tags" id="tags"></div>
+<h3>性格比例</h3><div id="tr"></div>
+<h3>你在感情裡的樣子</h3><p id="a"></p><h3>你的優點</h3><p id="g"></p><h3>容易忽略的地方</h3><p id="w"></p><h3>她跟你在一起的感覺</h3><p id="b"></p><h3>這次送禮可以這樣做</h3><p id="c"></p><h3>你也帶一點</h3><p id="s2"></p></div>
+<div class="card" id="cardbox" style="display:none"><h2>幫你寫好的卡片</h2><p>挑一種語氣，改成你們的故事再抄上去</p><div class="tabs" id="tabs"></div><div class="note" id="n"></div><button class="copy" id="cp">複製這段</button>
+<a class="btn" href="https://tting2000.github.io/">點擊更了解 Ting</a><button class="again" id="again">再測一次</button></div>
+<footer>測驗結果僅供娛樂參考<br>Ting｜幣圈新手助教 @hst66__</footer>
 </div><script>
+// 每題選項依序對應 A 實際型、B 細心型、C 做功課型、D 大方型；tr = [觀察力, 規劃力, 行動力, 浪漫感]
+const QS=[
+["送她禮物，你通常怎麼挑",["直接問她要什麼","記下她說過想要的","看網路推薦","挑我買得起最好的"],[[1,2,3,0],[3,2,1,2],[1,3,1,1],[0,1,3,3]]],
+["她說今天很累，你會",["問她需要我做什麼","買她平常愛喝的過去","查怎麼幫她放鬆","直接訂一頓好吃的"],[[1,1,3,0],[3,1,2,2],[1,3,1,1],[1,0,3,3]]],
+["紀念日快到了，你會",["問她想怎麼過","安排去第一次約會的地方","提早排好整天的行程","訂一間很想帶她去的餐廳"],[[1,2,2,0],[3,2,1,3],[1,3,2,1],[1,1,3,3]]],
+["你們意見不同的時候，你會",["直接講清楚","先看她的表情再開口","想好怎麼說再談","先讓步，帶她去吃飯"],[[0,1,3,0],[3,1,1,2],[2,3,1,0],[1,0,2,3]]]];
+const TR=["觀察力","規劃力","行動力","浪漫感"];
 const D=[
-{o:"直接問她要什麼",t:"A 實際型",a:"你不想送錯，乾脆問清楚，省下很多猜的時間。",b:"東西一定用得到，只是少了一點拆禮物的期待。",c:"問的時候請她給 3 個選項，最後送哪一個先不要說。她拿到喜歡的，也還有驚喜。",n:"你說的三個我都有記得。\n選了這個，因為覺得你用的時候會很開心。"},
-{o:"記下她說過想要的",t:"B 細心型",a:"她隨口講的話你有放在心上，這點很多人做不到。",b:"看到禮物的那一刻，她會先想到是哪一天跟你說的。",c:"把當時的情境寫進卡片，例如哪一天、在哪裡看到的，這份禮物會更有記憶點。",n:"那天你在店裡看了很久，最後又放回去。\n我記得，所以今天把它帶回來給你。"},
-{o:"看網路推薦",t:"C 做功課型",a:"你怕送錯，所以先查大家都送什麼，態度很認真。",b:"推薦清單上的東西不太會出錯，但她可能會覺得換誰收都可以。",c:"挑好之後，加一樣只跟你們有關的東西，像是一張合照，或她喜歡的那家甜點。",n:"我查了很久，還是想挑一個像你的。\n旁邊那張照片，是我最喜歡的一天。"},
-{o:"挑我買得起最好的",t:"D 大方型",a:"喜歡一個人就想給最好的，你的心意很直接。",b:"她會很感動，也可能擔心你花太多，下次不知道怎麼回禮。",c:"先抓一個不影響生活的預算，省下來的留給一頓飯，兩個人一起過。",n:"想給你好一點的，因為你值得。\n吃飯的地方我也訂好了，今天你只要出現就好。"}];
-const $=i=>document.getElementById(i);
-$('opts').innerHTML=D.map((d,i)=>`<button class="opt" data-i="${i}"><b>${'ABCD'[i]}</b>${d.o}</button>`).join('');
-document.querySelectorAll('.opt').forEach(e=>e.onclick=()=>{const d=D[e.dataset.i];document.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',x===e));
-for(const k of ['t','a','b','c','n'])$(k).textContent=d[k];$('cp').textContent='複製這段';$('res').style.display='block';$('res').scrollIntoView({behavior:'smooth',block:'start'});});
-$('cp').onclick=async()=>{try{await navigator.clipboard.writeText($('n').textContent);$('cp').textContent='已複製';}catch(e){const r=document.createRange();r.selectNodeContents($('n'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('cp').textContent='已選取，長按複製';}};
+{t:"實際型",one:"有話直說，做得到才答應",tags:["直接","可靠","不拐彎"],
+a:"你不喜歡猜來猜去，想知道就直接問。答應的事會做到，不太說好聽話，但有需要的時候一定在。",
+g:"跟你相處很安心。你說好就是好，說不行就是不行，她不用一直揣測你在想什麼。",
+w:"你覺得講清楚就好，她有時候想要的是你先想到。偶爾不要問，自己做決定一次，她會很意外。",
+b:"很踏實，遇到事情會第一個想到你。只是有時候會希望多一點小驚喜。",
+c:"請她列 3 個想要的東西，最後送哪一個先不要說。東西一定用得到，她拆的時候也還有期待。",
+n:["謝謝你這一年陪在我旁邊。\n我不太會說好聽的話，但你需要我的時候，我都會在。\n這個是你之前說想要的，希望你每次用到的時候，都會想到我。\n聖誕快樂。","你列的三個我都有看。\n想了很久選這個，因為覺得最適合你。\n剩下兩個先留著，明年還有機會。\n聖誕快樂，今天晚餐你選。","有些話平常說不出口，寫在這裡比較容易。\n跟你在一起之後，我開始會想以後的事。\n以前我覺得一個人也很好，現在比較喜歡兩個人。\n謝謝你願意跟我一起。"]},
+{t:"細心型",one:"她隨口說的話，你都記得",tags:["觀察入微","溫柔","念舊"],
+a:"你很會注意小地方，她換了髮型、心情不太好，你通常很快就發現。你表達喜歡的方式，是把她的事放在心上。",
+g:"你記得的那些小事，會讓她覺得自己很重要。這種感覺花錢買不到。",
+w:"你習慣先照顧她的感受，自己不開心的時候常常不說。她其實也想知道你在想什麼。",
+b:"被放在心上，很有安全感。有時候也會心疼你想太多。",
+c:"挑一個她說過、自己可能已經忘記的東西。卡片寫上那一天的情境，她會記得很久。",
+n:["那天你在店裡看了很久，最後又放回去。\n你可能已經忘了，可是我記得。\n今天把它帶回來給你。\n以後你喜歡的東西，都可以跟我說，我會一直記得。\n聖誕快樂。","我有一個小本子，專門記你說過的話。\n喜歡的飲料、想去的地方，還有這個。\n今天先完成一個，剩下的我們慢慢來。\n聖誕快樂，明年請多指教。","認識你之後，我變得很喜歡觀察一個人。\n你開心的時候會一直講話，累的時候會很安靜。\n每一種樣子的你，我都很喜歡。\n希望明年的聖誕節，也是跟你一起過。"]},
+{t:"做功課型",one:"重要的事，你會先準備好",tags:["認真","有計畫","謹慎"],
+a:"你不喜歡出錯，重要的日子會先查、先比較、先排好。你的喜歡不太說出口，都放在準備的過程裡。",
+g:"跟你出門很輕鬆，餐廳訂好了、路線查好了，她只要好好享受就好。",
+w:"計畫一變你就容易緊張。她不一定需要完美的行程，臨時改去散步，也可以是很好的一天。",
+b:"很放心，知道你有認真在準備。偶爾會希望你放鬆一點，跟著感覺走。",
+c:"照推薦清單挑好主禮物，再加一樣只跟你們有關的東西，像是一張合照，或她喜歡的那家甜點。",
+n:["為了挑這個禮物，我看了很多篇推薦。\n看到最後發現，沒有一篇是在寫你。\n所以我選了一個我覺得最像你的。\n希望你打開的時候會笑。\n聖誕快樂。","報告一下，這份禮物經過三天的研究。\n比較過顏色、大小，還偷看了你平常用的東西。\n如果還是選錯，請給我一次補考的機會。\n聖誕快樂。","我做什麼事都喜歡先計畫好。\n只有遇到你這件事，完全不在計畫裡。\n也是這幾年最好的一件事。\n謝謝你出現，聖誕快樂。"]},
+{t:"大方型",one:"喜歡一個人，就想給她最好的",tags:["熱情","有行動力","浪漫"],
+a:"你喜歡就會表現出來，想到什麼馬上去做。看到她開心，你比她還開心。",
+g:"你很願意付出，也很會製造回憶。跟你在一起的日子常常有驚喜。",
+w:"你有時候用禮物代替說話。她很感動，也可能擔心你花太多，其實陪她聊聊天就很夠了。",
+b:"被寵愛，很有儀式感。有時候會想，自己該怎麼回報你。",
+c:"先抓一個不影響生活的預算，禮物挑一樣有質感的就好，把時間留給一頓飯，好好聊天。",
+n:["想把好的東西都給你，因為你值得。\n今天的禮物只是一小部分，\n我更想給你的是每一個可以一起過的節日。\n今天什麼都不用想，跟著我就好。\n聖誕快樂。","本來想買更大的，怕你搬不回家。\n所以先送這個，剩下的用陪你吃飯來補。\n吃多少都算我的。\n聖誕快樂。","我很常送你東西，卻很少好好跟你說謝謝。\n謝謝你包容我，也謝謝你在我累的時候陪我。\n以後除了禮物，我也想多花一點時間在你身上。\n聖誕快樂。"]}];
+const V=["溫柔","輕鬆","真心"],$=i=>document.getElementById(i);let i,ans,r,v;
+function start(){i=0;ans=[];$('quiz').style.display='block';$('res').style.display=$('cardbox').style.display='none';show();}
+function show(){const q=QS[i];$('bar').style.width=i/QS.length*100+'%';$('step').textContent=(i+1)+' / '+QS.length;$('q').textContent=q[0];
+$('opts').innerHTML=q[1].map((o,k)=>'<button class="opt" data-k="'+k+'"><b>'+'ABCD'[k]+'</b>'+o+'</button>').join('');
+document.querySelectorAll('.opt').forEach(e=>e.onclick=()=>{ans.push(+e.dataset.k);++i<QS.length?show():done();});}
+function done(){const c=[0,0,0,0],p=[0,0,0,0];ans.forEach((k,j)=>{c[k]++;QS[j][2][k].forEach((x,z)=>p[z]+=x)});
+r=ans[0];c.forEach((x,k)=>{if(x>c[r])r=k});let s=-1;c.forEach((x,k)=>{if(k!==r&&x&&(s<0||x>c[s]))s=k});
+const d=D[r];$('t').textContent='ABCD'[r]+' '+d.t;for(const k of ['one','a','g','w','b','c'])$(k).textContent=d[k];
+$('tags').innerHTML=d.tags.map(x=>'<span>'+x+'</span>').join('');
+$('tr').innerHTML=TR.map((x,z)=>{const y=p[z]/12;return '<div class="tr"><span>'+x+'</span><div><i style="width:'+Math.max(8,y*100)+'%"></i></div><em>'+(y>=.65?'高':y>=.35?'中':'低')+'</em></div>'}).join('');
+$('s2').textContent=s<0?'四題都選同一型，你的個性非常一致。':D[s].t+'：'+D[s].one+'。';
+$('tabs').innerHTML=V.map((x,k)=>'<button data-v="'+k+'">'+x+'</button>').join('');document.querySelectorAll('.tabs button').forEach(e=>e.onclick=()=>note(+e.dataset.v));note(0);
+$('quiz').style.display='none';$('res').style.display=$('cardbox').style.display='block';scrollTo({top:0});}
+function note(k){v=k;$('n').textContent=D[r].n[k];$('cp').textContent='複製這段';document.querySelectorAll('.tabs button').forEach((e,j)=>e.classList.toggle('on',j===k));}
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText(D[r].n[v]);$('cp').textContent='已複製';}catch(e){const x=document.createRange();x.selectNodeContents($('n'));const s=getSelection();s.removeAllRanges();s.addRange(x);$('cp').textContent='已選取，長按複製';}};
+$('again').onclick=()=>{start();scrollTo({top:0});};start();
 </script></body></html>

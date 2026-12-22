@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>節日預算表｜Ting</title><meta property="og:title" content="節日預算表｜Ting"><meta name="theme-color" content="#EBC48C">
+<title>節日預算表＋禮物建議｜Ting</title><meta property="og:title" content="節日預算表＋禮物建議｜Ting"><meta name="theme-color" content="#EBC48C">
 <link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&display=swap" rel="stylesheet">
 <style>:root{--bg:#F0D3A4;--card:#FAECD2;--ink:#2B2118;--mute:#6E5841;--red:#B3202A;--line:#D3AF7B}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -21,8 +21,11 @@ input:focus{outline:2px solid var(--red)}
 .sum b.r{color:var(--red)}
 .tip{font-size:14px;color:var(--mute);margin-top:8px}
 .btn{display:block;text-align:center;border-radius:14px;padding:15px;font-size:17px;font-weight:700;text-decoration:none;margin-top:20px;background:var(--red);color:#fff}
+.ch{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.ch button{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 4px;cursor:pointer}.ch .on{border-color:var(--red);color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+.lab{font-size:15px;color:var(--mute);margin-top:12px}
+.it{border-top:1.5px dashed var(--line);padding:14px 0 12px;margin-top:4px}.it b{font-size:19px;font-weight:700}.it p{font-size:15px;color:var(--mute)}
 footer{margin-top:22px;text-align:center;font-size:13px;color:var(--mute)}</style></head><body><div class="app">
-<header><div class="who"><img src="../img/avatar-ig3.jpg" alt="">Ting｜幣圈新手助教</div><h1>節日預算表</h1><p class="lead">填 3 個數字，算出禮物可以花多少</p></header>
+<header><div class="who"><img src="../img/avatar-ig3.jpg" alt="">Ting｜幣圈新手助教</div><h1>節日預算表</h1><p class="lead">先算預算，再看可以送她什麼</p></header>
 <div class="card"><h2>① 這個月可以花的錢</h2>
 <label>月薪<input id="s" inputmode="numeric" placeholder="40,000"></label>
 <label>固定支出<input id="f" inputmode="numeric" placeholder="22,000"></label>
@@ -30,22 +33,37 @@ footer{margin-top:22px;text-align:center;font-size:13px;color:var(--mute)}</styl
 <div class="sum"><span>可以花的錢</span><b id="free">10,000 元</b></div>
 <div class="sum"><span>禮物抓 2～3 成</span><b class="r" id="gift">2,000～3,000 元</b></div>
 <p class="tip" id="t1">灰色數字是範例，填上你自己的就會重算</p></div>
-<div class="card"><h2>② 這個節日打算怎麼花</h2>
-<label>禮物<input class="p" inputmode="numeric" placeholder="0"></label>
-<label>吃飯<input class="p" inputmode="numeric" placeholder="0"></label>
-<label>交通、住宿<input class="p" inputmode="numeric" placeholder="0"></label>
-<label>包裝、卡片<input class="p" inputmode="numeric" placeholder="0"></label>
-<div class="sum"><span>一共</span><b id="tot">0 元</b></div>
-<div class="sum"><span id="ll">過完節還剩</span><b class="r" id="left">10,000 元</b></div>
-<p class="tip" id="t2">剩下的要用到下次發薪，記得留吃飯和交通的錢</p></div>
+<div class="card"><h2>② 她是哪一種</h2><div class="ch" id="ty"></div>
+<p class="lab">禮物預算（照上面算好的選，也可以自己改）</p><div class="ch" id="bu"></div></div>
+<div class="card"><h2 id="h3">③ 建議送的東西</h2><div id="list"></div><p class="tip" id="tip"></p></div>
 <a class="btn" href="https://tting2000.github.io/">點擊更了解 Ting</a>
-<footer>你填的數字只在這支手機上計算，不會傳出去<br>2～3 成是抓預算的參考，可以依自己的狀況調整<br>@hst66__</footer>
+<footer>你填的數字只在這支手機上計算，不會傳出去<br>價格依品牌和店家不同，下單前先確認<br>@hst66__</footer>
 </div><script>
-const $=i=>document.getElementById(i),n=e=>+String(e.value).replace(/\D/g,'')||0,m=x=>Math.round(x).toLocaleString('en-US')+' 元';
+const B=["1,000 以下","1,000～3,000","3,000～6,000","6,000 以上"],T=["實用派","儀式感派","愛打扮","喜歡體驗"];
+const G=[
+[[["保溫杯","每天都用得到，挑她常穿的顏色"],["室內毛拖鞋","冬天在家很需要，記得先看尺寸"],["護手霜組","放包包、放公司都方便"]],
+ [["香氛蠟燭＋手寫卡片","晚上點起來很有氣氛"],["一小束花","當天親手交給她，比外送有感覺"],["合照相框","挑一張她也喜歡的照片"]],
+ [["髮飾或鯊魚夾組","照她平常的穿搭挑"],["素色圍巾","米色、灰色最好搭"],["唇膏","先偷看她現在用的色號"]],
+ [["兩張電影票","連爆米花一起準備好"],["聖誕市集約會","吃的喝的你來付"],["桌遊或拼圖","週末在家一起完成"]]],
+[[["肩頸按摩器","適合每天坐辦公室的她"],["隨行咖啡杯＋咖啡豆","早上出門可以帶著走"],["好一點的睡衣","在家天天穿得到"]],
+ [["永生花","可以放很久，擺在房間很好看"],["刻字飾品","刻日期或名字縮寫，要提早訂"],["拍立得相本","先貼幾張你們的照片，剩下一起拍"]],
+ [["純銀項鍊或耳環","簡單的款式最不會出錯"],["香水","先問她喜歡花香還是木質調"],["羊毛圍巾＋手套","冬天出門一整套"]],
+ [["雙人手作課","戒指、陶藝、調香都可以"],["雙人下午茶","先訂位，挑靠窗的位子"],["展覽門票＋晚餐","看完剛好有話題聊"]]],
+[[["藍牙耳機","通勤、運動都會用到"],["吹風機","每天用，換好一點的很有感"],["真皮短夾或卡夾","看她現在的已經舊了就很適合"]],
+ [["聖誕節餐廳晚餐","節日位子很快滿，今天就先訂"],["客製對戒","先偷量她平常戴的戒圍"],["花束＋飾品","兩樣一起給，拆的時候更開心"]],
+ [["輕珠寶項鍊","選可以天天戴的細鍊"],["小包","先看她常揹的大小和顏色"],["保養品組","買她正在用的那一牌"]],
+ [["雙人 SPA","適合最近很累的她"],["演唱會或音樂劇門票","先確認她那天有空"],["一日小旅行","車票和餐廳都先排好"]]],
+[[["掃地機器人","一起住或自己住都省時間"],["智慧手錶","愛運動、愛記錄的她會喜歡"],["空氣清淨機","過敏的她每天都用得到"]],
+ [["旅館住一晚","房間先佈置好再帶她過去"],["K 金飾品","可以戴很多年，有紀念意義"],["兩個人的寫真拍攝","拍完還有照片可以留著"]],
+ [["有質感的手錶","先看她習慣戴金色還是銀色"],["皮件包包","她常逛的牌子最安全"],["大衣","最好帶她去試穿"]],
+ [["兩天一夜旅行","地點選她提過想去的"],["溫泉旅館","冬天剛剛好，假日要早點訂"],["一期課程","舞蹈、烘焙、畫畫，選她想學的"]]]];
+const $=i=>document.getElementById(i),n=e=>+String(e.value).replace(/\D/g,'')||0,m=x=>Math.round(x).toLocaleString('en-US')+' 元';let ty=0,bu=1;
+function chips(id,a,cur,f){$(id).innerHTML=a.map((x,k)=>'<button class="'+(k===cur?'on':'')+'">'+x+'</button>').join('');[...$(id).children].forEach((e,k)=>e.onclick=()=>f(k));}
+function draw(){chips('ty',T,ty,k=>{ty=k;draw()});chips('bu',B,bu,k=>{bu=k;draw()});$('h3').textContent='③ 建議送'+T[ty]+'這些';
+$('list').innerHTML=G[bu][ty].map(x=>'<div class="it"><b>'+x[0]+'</b><p>'+x[1]+'</p></div>').join('');$('tip').textContent=bu===0?'預算不多也沒關係，加一張手寫卡片，心意一樣看得到':'不管送哪一樣，都記得附一張手寫卡片';}
 function calc(){const own=['s','f','v'].some(k=>$(k).value);const [s,f,v]=own?['s','f','v'].map(k=>n($(k))):[40000,22000,8000];const free=s-f-v,ok=free>0;
 $('free').textContent=m(free);$('gift').textContent=ok?Math.round(free*.2).toLocaleString('en-US')+'～'+m(free*.3):'0 元';
 $('t1').textContent=!own?'灰色數字是範例，填上你自己的就會重算':!s?'先填月薪':ok?'禮物抓在這個範圍，生活費比較不會受影響':'這個月已經沒有多的錢，手寫卡片或一起煮一頓飯也很好';
-const t=[...document.querySelectorAll('.p')].reduce((a,e)=>a+n(e),0),l=free-t;$('tot').textContent=m(t);$('ll').textContent=l<0?'超出預算':'過完節還剩';$('left').textContent=m(Math.abs(l));
-$('t2').textContent=l<0?'先把超出的部分調低，盡量不要刷卡分期':'剩下的要用到下次發薪，記得留吃飯和交通的錢';}
-document.querySelectorAll('input').forEach(e=>e.oninput=()=>{const x=e.value.replace(/\D/g,'').slice(0,8);e.value=x?(+x).toLocaleString('en-US'):'';calc();});calc();
+const x=ok?free*.3:0;bu=x<=1000?0:x<=3000?1:x<=6000?2:3;draw();}
+['s','f','v'].forEach(k=>$(k).oninput=()=>{const e=$(k),x=e.value.replace(/\D/g,'').slice(0,8);e.value=x?(+x).toLocaleString('en-US'):'';calc();});calc();
 </script></body></html>
