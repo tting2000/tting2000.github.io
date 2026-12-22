@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>作息小測驗｜Ting</title><meta property="og:title" content="作息小測驗｜Ting"><meta name="theme-color" content="#060B1E">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#060B1E;--card:#111A38;--ink:#FFF6EE;--mute:#A3AFD0;--ac:#9DBBFF;--on:#060B1E;--line:#2A3965;--fld:#1A2549}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif;line-height:1.7}
+.app{max-width:480px;margin:0 auto;padding:0 20px 40px}
+header{padding:32px 4px 6px;text-align:center}
+.who{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;color:var(--mute)}.who img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+h1{font-size:25px;font-weight:700;margin-top:16px;line-height:1.45;letter-spacing:.03em;font-family:"Noto Serif TC",serif;}h1 em{font-style:normal;color:var(--ac)}
+.lead{margin-top:6px;font-size:14px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px}
+h2{font-size:19px;font-weight:700;color:var(--ac);margin-bottom:6px}h3{font-size:15px;font-weight:700;margin-top:18px}
+.card p{font-size:15px;margin-top:6px}.card .tip{font-size:14px;color:var(--mute);margin-top:10px}
+.big{font-size:30px;font-weight:700;color:var(--ac);text-align:center;margin:6px 0;line-height:1.35}.cen{text-align:center}
+button{font:inherit;cursor:pointer;color:var(--ink)}
+.opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px;font-size:15px}.opt b{color:var(--ac);font-size:17px}
+.bar{height:4px;background:var(--line);border-radius:4px;margin:14px 0 6px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .3s}
+.step{font-size:12px;color:var(--mute);text-align:right}.q{font-size:18px;font-weight:700;margin:10px 0 4px}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}.tags span{border:1px solid var(--ac);color:var(--ac);border-radius:20px;padding:3px 14px;font-size:14px}
+.tr{display:grid;grid-template-columns:72px 1fr auto;gap:10px;align-items:center;font-size:14px;margin-top:10px}.tr div{height:9px;background:var(--line);border-radius:8px;overflow:hidden}.tr i{display:block;height:100%;background:var(--ac);border-radius:8px;transition:width .4s}.tr em{font-style:normal;color:var(--mute);text-align:right;white-space:nowrap}
+.ch{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px}.ch.c3{grid-template-columns:repeat(3,1fr)}.ch.c4{grid-template-columns:repeat(4,1fr)}.ch button{background:var(--fld);border:1px solid var(--line);border-radius:12px;padding:10px 4px;font-size:15px}.ch .on{background:var(--ac);border-color:var(--ac);color:var(--on);font-weight:700}
+label.f{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;padding:7px 0}label.f input{width:138px;font:inherit;font-size:17px;text-align:right;color:var(--ink);background:var(--fld);border:1px solid var(--line);border-radius:10px;padding:8px 12px}input:focus{outline:2px solid var(--ac)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1.5px dashed var(--line);margin-top:10px;padding-top:12px;font-size:15px}.sum b{font-size:19px;font-weight:700;white-space:nowrap}.sum b.r{color:var(--ac)}
+.ck{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:13px 0;font-size:15px}.ck i{flex:none;width:22px;height:22px;border:1.5px solid var(--ac);border-radius:7px;margin-top:2px;font-style:normal;display:grid;place-items:center;font-size:14px;line-height:1;color:transparent}.ck.on i{background:var(--ac);color:var(--on)}.ck small{display:block;font-size:13px;color:var(--mute)}
+.say{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding:12px 0;font-size:15px}.say span{flex:1}.say button,.copy{flex:none;background:none;border:1px solid var(--ac);color:var(--ac);border-radius:10px;padding:6px 12px;font-size:13px}
+.btn{display:block;text-align:center;border-radius:16px;padding:15px;font-size:16px;font-weight:700;text-decoration:none;margin-top:20px;background:var(--ac);color:var(--on)}
+.again{display:block;margin:14px auto 0;background:none;border:0;color:var(--mute);font-size:13px;text-decoration:underline}
+footer{margin-top:24px;text-align:center;font-size:12px;color:var(--mute);line-height:1.8}</style></head><body><div class="app">
+<header><div class="who"><img src="../img/avatar-ig3.jpg" alt="">Ting｜幣圈新手助教</div><h1>你的作息<br><em>適合哪個市場</em></h1><p class="lead">5 題，選最像你的</p></header>
+<div class="card" id="qz"><div class="step" id="st"></div><div class="bar"><i id="br"></i></div><div class="q" id="q"></div><div id="op"></div></div>
+<div id="rs" style="display:none"><div class="card cen"><p>你的作息比較適合</p><div class="big" id="v"></div><p id="tx"></p><div class="tags" id="tg"></div></div><div class="card"><h2>跟你的作息合不合</h2><div id="ba"></div></div><div class="card"><h2>給你的小提醒</h2><div id="tp"></div></div><div class="card" id="me" style="border:1.5px solid var(--ac)"><div style="display:flex;gap:16px;align-items:center"><img src="../img/avatar-ig3.jpg" alt="Ting" style="width:92px;height:92px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--ac)"><h2 style="margin:0;font-size:21px;line-height:1.4">時間對了，想學投資<br>我可以教你</h2></div><p id="mt" style="margin-top:14px"></p><p>我平常就在帶新手學投資，從加密貨幣開始教。怎麼準備資金、怎麼看漲跌、怎麼控制風險，一步一步帶你。</p><div class="tags"><span>免費</span><span>4 天</span><span>每天約 10 分鐘</span></div><a class="btn" href="https://tting2000.github.io/">免費跟 Ting 學投資</a></div><button class="again" id="ag">再測一次</button></div>
+<div class="card"><h2>三個市場的時間</h2><div class="sum"><span>台股</span><b>9:00～13:30</b></div><div class="sum"><span>美股（夏令）</span><b>21:30～04:00</b></div><div class="sum"><span>美股（冬令）</span><b>22:30～05:00</b></div><div class="sum"><span>加密貨幣</span><b class="r">24 小時</b></div><p class="tip">都是台灣時間。台股和美股假日休市。</p></div>
+<footer>測驗只看作息，不代表哪個市場比較會賺<br>內容為教學分享，非投資建議。投資有風險，可能虧損本金<br>Ting｜幣圈新手助教 @hst66__</footer>
+</div><script>
+const $=i=>document.getElementById(i),n=e=>+String(e.value).replace(/\D/g,'')||0,nf=x=>Math.round(x).toLocaleString('en-US'),m=x=>nf(x)+' 元';
+function money(ids,f){ids.forEach(k=>$(k).oninput=()=>{const e=$(k),x=e.value.replace(/\D/g,'').slice(0,9);e.value=x?(+x).toLocaleString('en-US'):'';f();});}
+function chips(id,a,cur,f){$(id).innerHTML=a.map((x,k)=>'<button class="'+(k===cur?'on':'')+'">'+x+'</button>').join('');[...$(id).children].forEach((e,k)=>e.onclick=()=>f(k));}
+async function cp(t,b){try{await navigator.clipboard.writeText(t);b.textContent='已複製';}catch(e){b.textContent='請長按文字複製';}setTimeout(()=>b.textContent='複製',1800);}
+function says(id,a){$(id).innerHTML=a.map(x=>'<div class="say"><span>'+x+'</span><button>複製</button></div>').join('');[...$(id).querySelectorAll('button')].forEach((b,k)=>b.onclick=()=>cp(a[k],b));}
+function checks(id,a,f){$(id).innerHTML=a.map(x=>'<button class="ck"><i>✓</i><span>'+x[0]+(x[1]?'<small>'+x[1]+'</small>':'')+'</span></button>').join('');const L=[...$(id).children],go=()=>f(L.filter(e=>e.classList.contains('on')).length,L.length);L.forEach(e=>e.onclick=()=>{e.classList.toggle('on');go();});go();}
+function bars(a){return a.map(([l,p,v])=>'<div class="tr"><span>'+l+'</span><div><i style="width:'+Math.max(2,Math.min(100,p*100))+'%"></i></div><em>'+v+'</em></div>').join('');}
+
+const Q=[['早上 9 點到下午 1 點半，你通常在？',[['可以偶爾看手機',[3,0,1,0]],['上班很忙，沒空看',[0,2,2,2]],['在睡覺或時間自由',[1,2,2,0]]]],['晚上 10 點以後，你通常？',[['還很有精神',[0,3,2,0]],['看情況',[1,1,2,1]],['準備睡了',[2,0,0,2]]]],['放假的時候，會想看投資嗎？',[['會，假日比較有空',[0,0,3,0]],['偶爾看一下',[1,1,1,1]],['不想，假日就是要休息',[2,2,0,2]]]],['睡覺的時候價格大漲大跌，你會？',[['照計畫走，不太受影響',[0,2,3,1]],['會忍不住一直看',[2,0,0,2]],['完全睡不著',[2,0,0,4]]]],['一天願意花多少時間看盤？',[['10 分鐘以內',[0,0,0,4]],['半小時左右',[2,1,2,1]],['1 小時以上',[2,2,2,0]]]]];
+const R=[['台股','白天有空看，收盤就能放下，下午和晚上都是自己的時間。',['9:00～13:30','假日休市'],[['開盤前先想好要不要動','盤中比較不會衝動'],['先分清楚顏色','台股是紅漲綠跌']]],['美股','晚上比較有精神，開盤的時間剛好接得上你的作息。',['晚上開盤','假日休市'],[['先決定幾點要睡','不用看到收盤'],['留意夏令和冬令','開盤時間會差 1 小時']]],['加密貨幣','時間最彈性，下班後、假日都能看，價格變動也不太影響你的作息。',['24 小時','假日也能交易'],[['設好固定看盤的時間','不然會一直想打開來看'],['漲跌比較大','只放不影響生活的錢']]],['定期定額','你不適合一直盯著價格，設定好固定時間、固定金額去買，比較安心。',['不用盯盤','每個月一次'],[['用好幾年用不到的錢','中間要用錢才不用急著賣'],['還是會賠','買之前先看懂買的是什麼']]]];
+let i=0,s=[0,0,0,0];const mxs=[0,0,0,0].map((x,k)=>Q.reduce((a,q)=>a+Math.max(...q[1].map(o=>o[1][k])),0));
+function show(){$('st').textContent=(i+1)+' / 5';$('br').style.width=i/5*100+'%';$('q').textContent=Q[i][0];$('op').innerHTML=Q[i][1].map((o,k)=>'<button class="opt"><b>'+'ABC'[k]+'</b>'+o[0]+'</button>').join('');[...$('op').children].forEach((e,k)=>e.onclick=()=>{Q[i][1][k][1].forEach((x,z)=>s[z]+=x);if(++i<5)show();else done();});}
+function done(){const p=s.map((x,k)=>x/mxs[k]),b=p.indexOf(Math.max(...p)),r=R[b];$('qz').style.display='none';$('rs').style.display='block';$('v').textContent=r[0];$('tx').textContent=r[1];$('tg').innerHTML=r[2].map(x=>'<span>'+x+'</span>').join('');$('ba').innerHTML=bars(R.map((x,k)=>[x[0],p[k],Math.round(p[k]*100)+'%']));$('tp').innerHTML=r[3].map(x=>'<div class="ck"><span>'+x[0]+'<small>'+x[1]+'</small></span></div>').join('');$('mt').textContent=b===3?'不用一直盯盤也能開始，先學會怎麼挑、怎麼看風險。':'時間合得來是第一步，接下來要學的是怎麼看、怎麼控制風險。';scrollTo(0,0);}
+$('ag').onclick=()=>{i=0;s=[0,0,0,0];$('qz').style.display='block';$('rs').style.display='none';show();scrollTo(0,0);};show();
+</script></body></html>
