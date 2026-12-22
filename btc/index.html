@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>比特幣小算盤｜Ting</title><meta property="og:title" content="比特幣小算盤｜Ting"><meta name="theme-color" content="#120C04">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#120C04;--card:#21180A;--ink:#FFF6EE;--mute:#B9A88C;--ac:#F5B94A;--on:#120C04;--line:#43331A;--fld:#2C200E}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif;line-height:1.7}
+.app{max-width:480px;margin:0 auto;padding:0 20px 40px}
+header{padding:32px 4px 6px;text-align:center}
+.who{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;color:var(--mute)}.who img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+h1{font-size:25px;font-weight:700;margin-top:16px;line-height:1.45;letter-spacing:.03em;font-family:"Noto Serif TC",serif;}h1 em{font-style:normal;color:var(--ac)}
+.lead{margin-top:6px;font-size:14px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px}
+h2{font-size:19px;font-weight:700;color:var(--ac);margin-bottom:6px}h3{font-size:15px;font-weight:700;margin-top:18px}
+.card p{font-size:15px;margin-top:6px}.card .tip{font-size:14px;color:var(--mute);margin-top:10px}
+.big{font-size:30px;font-weight:700;color:var(--ac);text-align:center;margin:6px 0;line-height:1.35}.cen{text-align:center}
+button{font:inherit;cursor:pointer;color:var(--ink)}
+.opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px;font-size:15px}.opt b{color:var(--ac);font-size:17px}
+.bar{height:4px;background:var(--line);border-radius:4px;margin:14px 0 6px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .3s}
+.step{font-size:12px;color:var(--mute);text-align:right}.q{font-size:18px;font-weight:700;margin:10px 0 4px}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}.tags span{border:1px solid var(--ac);color:var(--ac);border-radius:20px;padding:3px 14px;font-size:14px}
+.tr{display:grid;grid-template-columns:72px 1fr auto;gap:10px;align-items:center;font-size:14px;margin-top:10px}.tr div{height:9px;background:var(--line);border-radius:8px;overflow:hidden}.tr i{display:block;height:100%;background:var(--ac);border-radius:8px;transition:width .4s}.tr em{font-style:normal;color:var(--mute);text-align:right;white-space:nowrap}
+.ch{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px}.ch.c3{grid-template-columns:repeat(3,1fr)}.ch.c4{grid-template-columns:repeat(4,1fr)}.ch button{background:var(--fld);border:1px solid var(--line);border-radius:12px;padding:10px 4px;font-size:15px}.ch .on{background:var(--ac);border-color:var(--ac);color:var(--on);font-weight:700}
+label.f{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;padding:7px 0}label.f input{width:138px;font:inherit;font-size:17px;text-align:right;color:var(--ink);background:var(--fld);border:1px solid var(--line);border-radius:10px;padding:8px 12px}input:focus{outline:2px solid var(--ac)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1.5px dashed var(--line);margin-top:10px;padding-top:12px;font-size:15px}.sum b{font-size:19px;font-weight:700;white-space:nowrap}.sum b.r{color:var(--ac)}
+.ck{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:13px 0;font-size:15px}.ck i{flex:none;width:22px;height:22px;border:1.5px solid var(--ac);border-radius:7px;margin-top:2px;font-style:normal;display:grid;place-items:center;font-size:14px;line-height:1;color:transparent}.ck.on i{background:var(--ac);color:var(--on)}.ck small{display:block;font-size:13px;color:var(--mute)}
+.say{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding:12px 0;font-size:15px}.say span{flex:1}.say button,.copy{flex:none;background:none;border:1px solid var(--ac);color:var(--ac);border-radius:10px;padding:6px 12px;font-size:13px}
+.btn{display:block;text-align:center;border-radius:16px;padding:15px;font-size:16px;font-weight:700;text-decoration:none;margin-top:20px;background:var(--ac);color:var(--on)}
+.again{display:block;margin:14px auto 0;background:none;border:0;color:var(--mute);font-size:13px;text-decoration:underline}
+footer{margin-top:24px;text-align:center;font-size:12px;color:var(--mute);line-height:1.8}</style></head><body><div class="app">
+<header><div class="who"><img src="../img/avatar-ig3.jpg" alt="">Ting｜幣圈新手助教</div><h1>你的錢<br><em>能買到多少比特幣</em></h1><p class="lead">不用買一整顆，輸入金額就知道</p></header>
+<div class="card"><label class="f">我想用多少錢<input id="a" inputmode="numeric" placeholder="3,000"></label><div class="ch c4" id="qk"></div><label class="f" style="margin-top:10px">一顆比特幣（台幣）<input id="p" inputmode="numeric" placeholder="讀取中"></label><p class="tip" id="tp">正在讀取現在的價格</p></div>
+<div class="card"><p class="cen">可以買到大約</p><div class="big" id="v"></div><p class="cen" id="sa"></p><div class="sum"><span>占一整顆的</span><b id="pc"></b></div><div class="sum"><span>買到一整顆要</span><b id="fu"></b></div></div>
+<div class="card"><h2>價格變動，你的錢會變多少</h2><div class="ch c4" id="mv"></div><div class="sum"><span id="ml"></span><b class="r" id="mr"></b></div><div class="sum"><span>跟原本比</span><b id="md"></b></div><p class="tip">按不同的漲跌看看，心裡先有個底。</p></div>
+<div class="card" id="me" style="border:1.5px solid var(--ac)"><div style="display:flex;gap:16px;align-items:center"><img src="../img/avatar-ig3.jpg" alt="Ting" style="width:92px;height:92px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--ac)"><h2 style="margin:0;font-size:21px;line-height:1.4">想學怎麼買比特幣<br>我可以教你</h2></div><p id="mt" style="margin-top:14px"></p><p>我平常就在帶新手學投資，從加密貨幣開始教。怎麼準備資金、怎麼看漲跌、怎麼控制風險，一步一步帶你。</p><div class="tags"><span>免費</span><span>4 天</span><span>每天約 10 分鐘</span></div><a class="btn" href="https://tting2000.github.io/">免費跟 Ting 學投資</a></div>
+<div class="card"><h2>買之前先確認</h2><div id="ck"></div></div>
+<footer>沒有計算手續費和買賣價差，實際以平台報價為準<br>比特幣波動大，可能虧損本金。內容非投資建議<br>Ting｜幣圈新手助教 @hst66__</footer>
+</div><script>
+const $=i=>document.getElementById(i),n=e=>+String(e.value).replace(/\D/g,'')||0,nf=x=>Math.round(x).toLocaleString('en-US'),m=x=>nf(x)+' 元';
+function money(ids,f){ids.forEach(k=>$(k).oninput=()=>{const e=$(k),x=e.value.replace(/\D/g,'').slice(0,9);e.value=x?(+x).toLocaleString('en-US'):'';f();});}
+function chips(id,a,cur,f){$(id).innerHTML=a.map((x,k)=>'<button class="'+(k===cur?'on':'')+'">'+x+'</button>').join('');[...$(id).children].forEach((e,k)=>e.onclick=()=>f(k));}
+async function cp(t,b){try{await navigator.clipboard.writeText(t);b.textContent='已複製';}catch(e){b.textContent='請長按文字複製';}setTimeout(()=>b.textContent='複製',1800);}
+function says(id,a){$(id).innerHTML=a.map(x=>'<div class="say"><span>'+x+'</span><button>複製</button></div>').join('');[...$(id).querySelectorAll('button')].forEach((b,k)=>b.onclick=()=>cp(a[k],b));}
+function checks(id,a,f){$(id).innerHTML=a.map(x=>'<button class="ck"><i>✓</i><span>'+x[0]+(x[1]?'<small>'+x[1]+'</small>':'')+'</span></button>').join('');const L=[...$(id).children],go=()=>f(L.filter(e=>e.classList.contains('on')).length,L.length);L.forEach(e=>e.onclick=()=>{e.classList.toggle('on');go();});go();}
+function bars(a){return a.map(([l,p,v])=>'<div class="tr"><span>'+l+'</span><div><i style="width:'+Math.max(2,Math.min(100,p*100))+'%"></i></div><em>'+v+'</em></div>').join('');}
+
+const A=[1000,3000,5000,10000],M=[-50,-20,20,50];let mi=1,own=false;const S=x=>x.toFixed(8).replace(/0+$/,'').replace(/\.$/,'');
+function calc(){const a=$('a').value?n($('a')):3000,p=n($('p'));chips('qk',A.map(nf),A.indexOf(a),k=>{$('a').value=nf(A[k]);calc()});chips('mv',M.map(x=>(x>0?'漲 ':'跌 ')+Math.abs(x)+'%'),mi,k=>{mi=k;calc()});
+const b=p?a/p:0;$('v').textContent=!p?'先填價格':S(b)+' 顆';$('sa').textContent=p?'等於 '+nf(b*1e8)+' 聰，1 顆是 1 億聰':'';const pc=b*100;$('pc').textContent=!p?'－':pc>=1?pc.toFixed(1).replace('.0','')+'%':pc>=.0001?pc.toFixed(4).replace(/0+$/,'').replace(/\.$/,'')+'%':'不到 0.0001%';$('fu').textContent=p?m(p):'－';
+const r=a*(1+M[mi]/100);$('ml').textContent=nf(a)+' 元會變成';$('mr').textContent=m(r);$('md').textContent=(M[mi]>0?'多 ':'少 ')+m(Math.abs(r-a));$('mt').textContent='剛剛看到了，跌 50% 的話 '+nf(a)+' 元會剩 '+m(a/2)+'。先學會控制風險，再決定要放多少。';}
+money(['a','p'],calc);const pi=$('p').oninput;$('p').oninput=()=>{own=true;$('tp').textContent='用你填的價格計算';pi();};calc();
+const set=(x,s)=>{if(!(x>0))throw 0;if(own)return;const d=new Date();$('p').value=nf(x);$('tp').textContent=s+' 報價，'+d.getHours()+':'+String(d.getMinutes()).padStart(2,'0')+' 讀取，可以自己改';calc();};
+const G=u=>fetch(u,{signal:AbortSignal.timeout(6000)}).then(r=>r.json());
+G('https://api.coinbase.com/v2/prices/BTC-TWD/spot').then(j=>set(+j.data.amount,'Coinbase')).catch(()=>G('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=twd').then(j=>set(j.bitcoin.twd,'CoinGecko')).catch(()=>{if(!own){$('p').placeholder='自己填';$('tp').textContent='現在讀不到價格，請到你用的平台看一下，再填進來';}}));
+checks('ck',[["用閒錢買","短期會用到的錢先不要放"],["平台有完成洗錢防制登記","到金管會官網查得到"],["先買小金額","買一次、賣一次、提領一次，熟悉流程"],["不要借錢買","跌的時候還是要還"]],()=>{});
+</script></body></html>

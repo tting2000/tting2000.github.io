@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>槓桿試算｜Ting</title><meta property="og:title" content="槓桿試算｜Ting"><meta name="theme-color" content="#0A1020">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0A1020;--card:#161E33;--ink:#FFF6EE;--mute:#A9B2C8;--ac:#FF9A88;--on:#0A1020;--line:#2E3A57;--fld:#1E2842}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif;line-height:1.7}
+.app{max-width:480px;margin:0 auto;padding:0 20px 40px}
+header{padding:32px 4px 6px;text-align:center}
+.who{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;color:var(--mute)}.who img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+h1{font-size:25px;font-weight:700;margin-top:16px;line-height:1.45;letter-spacing:.03em;font-family:"Noto Serif TC",serif;}h1 em{font-style:normal;color:var(--ac)}
+.lead{margin-top:6px;font-size:14px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px}
+h2{font-size:19px;font-weight:700;color:var(--ac);margin-bottom:6px}h3{font-size:15px;font-weight:700;margin-top:18px}
+.card p{font-size:15px;margin-top:6px}.card .tip{font-size:14px;color:var(--mute);margin-top:10px}
+.big{font-size:30px;font-weight:700;color:var(--ac);text-align:center;margin:6px 0;line-height:1.35}.cen{text-align:center}
+button{font:inherit;cursor:pointer;color:var(--ink)}
+.opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px;font-size:15px}.opt b{color:var(--ac);font-size:17px}
+.bar{height:4px;background:var(--line);border-radius:4px;margin:14px 0 6px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .3s}
+.step{font-size:12px;color:var(--mute);text-align:right}.q{font-size:18px;font-weight:700;margin:10px 0 4px}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}.tags span{border:1px solid var(--ac);color:var(--ac);border-radius:20px;padding:3px 14px;font-size:14px}
+.tr{display:grid;grid-template-columns:72px 1fr auto;gap:10px;align-items:center;font-size:14px;margin-top:10px}.tr div{height:9px;background:var(--line);border-radius:8px;overflow:hidden}.tr i{display:block;height:100%;background:var(--ac);border-radius:8px;transition:width .4s}.tr em{font-style:normal;color:var(--mute);text-align:right;white-space:nowrap}
+.ch{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px}.ch.c3{grid-template-columns:repeat(3,1fr)}.ch.c4{grid-template-columns:repeat(4,1fr)}.ch button{background:var(--fld);border:1px solid var(--line);border-radius:12px;padding:10px 4px;font-size:15px}.ch .on{background:var(--ac);border-color:var(--ac);color:var(--on);font-weight:700}
+label.f{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;padding:7px 0}label.f input{width:138px;font:inherit;font-size:17px;text-align:right;color:var(--ink);background:var(--fld);border:1px solid var(--line);border-radius:10px;padding:8px 12px}input:focus{outline:2px solid var(--ac)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1.5px dashed var(--line);margin-top:10px;padding-top:12px;font-size:15px}.sum b{font-size:19px;font-weight:700;white-space:nowrap}.sum b.r{color:var(--ac)}
+.ck{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:13px 0;font-size:15px}.ck i{flex:none;width:22px;height:22px;border:1.5px solid var(--ac);border-radius:7px;margin-top:2px;font-style:normal;display:grid;place-items:center;font-size:14px;line-height:1;color:transparent}.ck.on i{background:var(--ac);color:var(--on)}.ck small{display:block;font-size:13px;color:var(--mute)}
+.say{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding:12px 0;font-size:15px}.say span{flex:1}.say button,.copy{flex:none;background:none;border:1px solid var(--ac);color:var(--ac);border-radius:10px;padding:6px 12px;font-size:13px}
+.btn{display:block;text-align:center;border-radius:16px;padding:15px;font-size:16px;font-weight:700;text-decoration:none;margin-top:20px;background:var(--ac);color:var(--on)}
+.again{display:block;margin:14px auto 0;background:none;border:0;color:var(--mute);font-size:13px;text-decoration:underline}
+footer{margin-top:24px;text-align:center;font-size:12px;color:var(--mute);line-height:1.8}</style></head><body><div class="app">
+<header><div class="who"><img src="../img/avatar-ig3.jpg" alt="">Ting｜幣圈新手助教</div><h1>開槓桿<br><em>跌多少會賠光</em></h1><p class="lead">調倍數，看漲跌對你的錢有多大影響</p></header>
+<div class="card"><label class="f">放進去的保證金<input id="a" inputmode="numeric" placeholder="10,000"></label><h3>開幾倍</h3><div class="ch c4" id="lv"></div><h3>押哪一邊</h3><div class="ch" id="sd"></div></div>
+<div class="card"><p class="cen" id="lb"></p><div class="big" id="v"></div><p class="cen" id="wr"></p></div>
+<div class="card"><h2 id="h"></h2><input type="range" id="r" min="-30" max="30" value="-5" step="1" aria-label="價格漲跌" style="width:100%;accent-color:var(--ac);margin-top:12px"><div style="display:flex;justify-content:space-between;font-size:13px;color:var(--mute)"><span>跌 30%</span><span>拉動看看</span><span>漲 30%</span></div><div class="sum"><span>合約，你的錢剩</span><b class="r" id="c1"></b></div><div class="sum"><span>現貨，你的錢剩</span><b id="c2"></b></div><h3>剩多少</h3><div id="br"></div><p class="tip" id="tx"></p></div>
+<div class="card" id="me" style="border:1.5px solid var(--ac)"><div style="display:flex;gap:16px;align-items:center"><img src="../img/avatar-ig3.jpg" alt="Ting" style="width:92px;height:92px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--ac)"><h2 style="margin:0;font-size:21px;line-height:1.4">想學怎麼控制風險<br>我可以教你</h2></div><p id="mt" style="margin-top:14px"></p><p>我平常就在帶新手學投資，從加密貨幣開始教。怎麼準備資金、怎麼看漲跌、怎麼控制風險，一步一步帶你。</p><div class="tags"><span>免費</span><span>4 天</span><span>每天約 10 分鐘</span></div><a class="btn" href="https://tting2000.github.io/">免費跟 Ting 學投資</a></div>
+<div class="card"><h2>碰合約之前</h2><div id="ck"></div></div>
+<footer>簡化試算，沒有計算維持保證金、手續費和資金費率，實際會更早被強制平倉<br>合約風險高，可能虧損全部保證金。內容非投資建議<br>Ting｜幣圈新手助教 @hst66__</footer>
+</div><script>
+const $=i=>document.getElementById(i),n=e=>+String(e.value).replace(/\D/g,'')||0,nf=x=>Math.round(x).toLocaleString('en-US'),m=x=>nf(x)+' 元';
+function money(ids,f){ids.forEach(k=>$(k).oninput=()=>{const e=$(k),x=e.value.replace(/\D/g,'').slice(0,9);e.value=x?(+x).toLocaleString('en-US'):'';f();});}
+function chips(id,a,cur,f){$(id).innerHTML=a.map((x,k)=>'<button class="'+(k===cur?'on':'')+'">'+x+'</button>').join('');[...$(id).children].forEach((e,k)=>e.onclick=()=>f(k));}
+async function cp(t,b){try{await navigator.clipboard.writeText(t);b.textContent='已複製';}catch(e){b.textContent='請長按文字複製';}setTimeout(()=>b.textContent='複製',1800);}
+function says(id,a){$(id).innerHTML=a.map(x=>'<div class="say"><span>'+x+'</span><button>複製</button></div>').join('');[...$(id).querySelectorAll('button')].forEach((b,k)=>b.onclick=()=>cp(a[k],b));}
+function checks(id,a,f){$(id).innerHTML=a.map(x=>'<button class="ck"><i>✓</i><span>'+x[0]+(x[1]?'<small>'+x[1]+'</small>':'')+'</span></button>').join('');const L=[...$(id).children],go=()=>f(L.filter(e=>e.classList.contains('on')).length,L.length);L.forEach(e=>e.onclick=()=>{e.classList.toggle('on');go();});go();}
+function bars(a){return a.map(([l,p,v])=>'<div class="tr"><span>'+l+'</span><div><i style="width:'+Math.max(2,Math.min(100,p*100))+'%"></i></div><em>'+v+'</em></div>').join('');}
+
+const LV=[2,5,10,20];let l=2,s=0;
+function calc(){chips('lv',LV.map(x=>x+' 倍'),l,k=>{l=k;calc()});chips('sd',['押會漲','押會跌'],s,k=>{s=k;$('r').value=-$('r').value;calc()});const a=$('a').value?n($('a')):10000,L=LV[l],x=+$('r').value,w=s?'漲':'跌',z=100/L;
+$('lb').textContent=L+' 倍，押會'+(s?'跌':'漲');$('v').textContent=w+' '+z+'% 就賠光';$('wr').textContent='你放 '+m(a)+'，實際在操作 '+m(a*L)+'的部位';
+const g=(s?-1:1)*x*L/100,c1=Math.max(0,a*(1+g)),c2=a*(1+x/100);$('h').textContent=x?'價格'+(x>0?'漲 ':'跌 ')+Math.abs(x)+'%':'價格沒有動';$('c1').textContent=!a?'先填保證金':c1<=0?'0 元，賠光':m(c1);$('c2').textContent=m(c2);const mx=Math.max(c1,c2,a)||1;$('br').innerHTML=bars([['合約',c1/mx,a?Math.round(c1/a*100)+'%':'0%'],['現貨',c2/mx,a?Math.round(c2/a*100)+'%':'0%']]);
+$('tx').textContent=!x?'拉動上面的滑桿，看漲跌的影響。':c1<=0?'保證金賠光之後會被強制平倉，就算後來價格回來，也跟你沒關係了。':g<0?'同樣的漲跌，合約的影響是現貨的 '+L+' 倍。':'看對的時候賺得多，看錯的時候也賠得一樣快。';
+$('mt').textContent=L+' 倍的時候，'+w+' '+z+'% 就賠光。先把現貨學會、把停損學會，再來看合約。';}
+money(['a'],calc);$('r').oninput=calc;calc();checks('ck',[["現貨已經會買會賣","新手先從現貨開始"],["知道怎麼設停損","先想好賠到多少就出場"],["只放賠光也不影響生活的錢","不要借錢，也不要動到生活費"],["看得懂強制平倉價","下單畫面上找得到"]],()=>{});
+</script></body></html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K 棒練習題｜Ting</title><meta property="og:title" content="K 棒練習題｜Ting"><meta name="theme-color" content="#D9BE97">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#D9BE97;--card:#F6EAD5;--ink:#26344A;--mute:#6A5B45;--ac:#A83226;--on:#fff;--line:#DCC6A0;--fld:#FFF9EE}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif;line-height:1.7}
+.app{max-width:480px;margin:0 auto;padding:0 20px 40px}
+header{padding:32px 4px 6px;text-align:center}
+.who{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;color:var(--mute)}.who img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+h1{font-size:25px;font-weight:700;margin-top:16px;line-height:1.45;letter-spacing:.03em;font-family:"Noto Serif TC",serif;}h1 em{font-style:normal;color:var(--ac)}
+.lead{margin-top:6px;font-size:14px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px}
+h2{font-size:19px;font-weight:700;color:var(--ac);margin-bottom:6px}h3{font-size:15px;font-weight:700;margin-top:18px}
+.card p{font-size:15px;margin-top:6px}.card .tip{font-size:14px;color:var(--mute);margin-top:10px}
+.big{font-size:30px;font-weight:700;color:var(--ac);text-align:center;margin:6px 0;line-height:1.35}.cen{text-align:center}
+button{font:inherit;cursor:pointer;color:var(--ink)}
+.opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px;font-size:15px}.opt b{color:var(--ac);font-size:17px}
+.bar{height:4px;background:var(--line);border-radius:4px;margin:14px 0 6px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .3s}
+.step{font-size:12px;color:var(--mute);text-align:right}.q{font-size:18px;font-weight:700;margin:10px 0 4px}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}.tags span{border:1px solid var(--ac);color:var(--ac);border-radius:20px;padding:3px 14px;font-size:14px}
+.tr{display:grid;grid-template-columns:72px 1fr auto;gap:10px;align-items:center;font-size:14px;margin-top:10px}.tr div{height:9px;background:var(--line);border-radius:8px;overflow:hidden}.tr i{display:block;height:100%;background:var(--ac);border-radius:8px;transition:width .4s}.tr em{font-style:normal;color:var(--mute);text-align:right;white-space:nowrap}
+.ch{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px}.ch.c3{grid-template-columns:repeat(3,1fr)}.ch.c4{grid-template-columns:repeat(4,1fr)}.ch button{background:var(--fld);border:1px solid var(--line);border-radius:12px;padding:10px 4px;font-size:15px}.ch .on{background:var(--ac);border-color:var(--ac);color:var(--on);font-weight:700}
+label.f{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;padding:7px 0}label.f input{width:138px;font:inherit;font-size:17px;text-align:right;color:var(--ink);background:var(--fld);border:1px solid var(--line);border-radius:10px;padding:8px 12px}input:focus{outline:2px solid var(--ac)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1.5px dashed var(--line);margin-top:10px;padding-top:12px;font-size:15px}.sum b{font-size:19px;font-weight:700;white-space:nowrap}.sum b.r{color:var(--ac)}
+.ck{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:13px 0;font-size:15px}.ck i{flex:none;width:22px;height:22px;border:1.5px solid var(--ac);border-radius:7px;margin-top:2px;font-style:normal;display:grid;place-items:center;font-size:14px;line-height:1;color:transparent}.ck.on i{background:var(--ac);color:var(--on)}.ck small{display:block;font-size:13px;color:var(--mute)}
+.say{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding:12px 0;font-size:15px}.say span{flex:1}.say button,.copy{flex:none;background:none;border:1px solid var(--ac);color:var(--ac);border-radius:10px;padding:6px 12px;font-size:13px}
+.btn{display:block;text-align:center;border-radius:16px;padding:15px;font-size:16px;font-weight:700;text-decoration:none;margin-top:20px;background:var(--ac);color:var(--on)}
+.again{display:block;margin:14px auto 0;background:none;border:0;color:var(--mute);font-size:13px;text-decoration:underline}
+footer{margin-top:24px;text-align:center;font-size:12px;color:var(--mute);line-height:1.8}</style></head><body><div class="app">
+<header><div class="who"><img src="../img/avatar-ig3.jpg" alt="">Ting｜幣圈新手助教</div><h1>K 棒<br><em>你看得懂嗎</em></h1><p class="lead">6 題，看圖選答案，選完馬上告訴你對不對</p></header>
+<div class="card" id="qz"><div class="step" id="st"></div><div class="bar"><i id="br"></i></div><div id="pic" style="text-align:center"></div><div class="q" id="q"></div><div class="ch" id="op"></div><p id="ex" style="display:none"></p><button class="btn" id="nx" style="display:none;width:100%;border:0">下一題</button></div>
+<div id="rs" style="display:none"><div class="card cen"><p>你答對了</p><div class="big" id="sc"></div><p id="rt"></p></div><div class="card" id="ms"><h2>再看一次這幾題</h2><div id="ml"></div></div><div class="card" id="me" style="border:1.5px solid var(--ac)"><div style="display:flex;gap:16px;align-items:center"><img src="../img/avatar-ig3.jpg" alt="Ting" style="width:92px;height:92px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--ac)"><h2 style="margin:0;font-size:21px;line-height:1.4">想學怎麼看盤<br>我可以教你</h2></div><p id="mt" style="margin-top:14px"></p><p>我平常就在帶新手學投資，從加密貨幣開始教。怎麼準備資金、怎麼看漲跌、怎麼控制風險，一步一步帶你。</p><div class="tags"><span>免費</span><span>4 天</span><span>每天約 10 分鐘</span></div><a class="btn" href="https://tting2000.github.io/">免費跟 Ting 學投資</a></div><div class="card"><h2>K 棒小抄</h2><p>實體：開盤價和收盤價中間那一塊。</p><p>影線：上下的細線，最上面是最高價，最下面是最低價。</p><p>顏色：幣圈和美股多半是綠漲紅跌，台股是紅漲綠跌。</p></div><button class="again" id="ag">再練一次</button></div>
+<footer>內容為教學分享，非投資建議。投資有風險，可能虧損本金<br>Ting｜幣圈新手助教 @hst66__</footer>
+</div><script>
+const $=i=>document.getElementById(i),n=e=>+String(e.value).replace(/\D/g,'')||0,nf=x=>Math.round(x).toLocaleString('en-US'),m=x=>nf(x)+' 元';
+function money(ids,f){ids.forEach(k=>$(k).oninput=()=>{const e=$(k),x=e.value.replace(/\D/g,'').slice(0,9);e.value=x?(+x).toLocaleString('en-US'):'';f();});}
+function chips(id,a,cur,f){$(id).innerHTML=a.map((x,k)=>'<button class="'+(k===cur?'on':'')+'">'+x+'</button>').join('');[...$(id).children].forEach((e,k)=>e.onclick=()=>f(k));}
+async function cp(t,b){try{await navigator.clipboard.writeText(t);b.textContent='已複製';}catch(e){b.textContent='請長按文字複製';}setTimeout(()=>b.textContent='複製',1800);}
+function says(id,a){$(id).innerHTML=a.map(x=>'<div class="say"><span>'+x+'</span><button>複製</button></div>').join('');[...$(id).querySelectorAll('button')].forEach((b,k)=>b.onclick=()=>cp(a[k],b));}
+function checks(id,a,f){$(id).innerHTML=a.map(x=>'<button class="ck"><i>✓</i><span>'+x[0]+(x[1]?'<small>'+x[1]+'</small>':'')+'</span></button>').join('');const L=[...$(id).children],go=()=>f(L.filter(e=>e.classList.contains('on')).length,L.length);L.forEach(e=>e.onclick=()=>{e.classList.toggle('on');go();});go();}
+function bars(a){return a.map(([l,p,v])=>'<div class="tr"><span>'+l+'</span><div><i style="width:'+Math.max(2,Math.min(100,p*100))+'%"></i></div><em>'+v+'</em></div>').join('');}
+
+const G='#2C7A4F',R='#B8382C',I='#26344A';
+const k=(c,a,b,h,l,x)=>'<svg viewBox="0 0 260 210" style="width:100%;max-width:270px;margin-top:6px"><line x1="130" x2="130" y1="'+h+'" y2="'+l+'" stroke="'+c+'" stroke-width="5" stroke-linecap="round"/><rect x="103" y="'+a+'" width="54" height="'+(b-a)+'" rx="4" fill="'+c+'"/>'+(x||[]).map(([t,y])=>'<path d="M164 '+y+'H196" stroke="'+I+'" stroke-width="2" stroke-dasharray="4 4"/><text x="204" y="'+(y+7)+'" font-size="20" font-weight="700" fill="'+I+'">'+t+'</text>').join('')+'</svg>';
+const Q=[['幣圈的圖，這根 K 棒是漲還是跌？',k(G,60,150,25,185),['漲','跌'],0,'幣圈的平台大多是綠漲紅跌，所以綠色這根是漲。'],
+['綠色代表漲，收盤價在哪裡？',k(G,60,150,25,185,[['A',60],['B',150]]),['A 上面','B 下面'],0,'漲的時候，下面是開盤價，上面是收盤價。'],
+['紅色代表跌，開盤價在哪裡？',k(R,60,150,25,185,[['A',60],['B',150]]),['A 上面','B 下面'],0,'跌的時候位置倒過來，上面開盤，下面收盤。'],
+['這根 K 棒的最高價在哪裡？',k(G,85,150,20,185,[['A',85],['B',20]]),['A 實體頂端','B 影線頂端'],1,'上影線的最上面，就是這段時間的最高價。'],
+['下影線這麼長，代表發生什麼事？',k(G,30,70,18,195),['衝上去，又被賣下來','跌下去，又被買回來'],1,'下影線很長，代表價格跌下去之後又被買回來。上影線很長就是相反。'],
+['換成台股的圖，這根是漲還是跌？',k(R,60,150,25,185),['漲','跌'],0,'台股的顏色跟幣圈相反，紅色是漲。看圖之前先確認你在哪個市場。']];
+let i=0,w=[];
+function show(){const [q,p,o]=Q[i];$('st').textContent=(i+1)+' / '+Q.length;$('br').style.width=i/Q.length*100+'%';$('pic').innerHTML=p;$('q').textContent=q;$('ex').style.display=$('nx').style.display='none';$('op').innerHTML=o.map(x=>'<button>'+x+'</button>').join('');[...$('op').children].forEach((e,j)=>e.onclick=()=>pick(j));}
+function pick(j){const a=Q[i][3],E=[...$('op').children];E.forEach(e=>e.onclick=null);E[a].style.cssText='background:'+G+';color:#fff;font-weight:700';if(j!==a){E[j].style.cssText='background:'+R+';color:#fff';w.push(i);}$('ex').innerHTML='<b>'+(j===a?'答對了。':'答錯了。')+'</b>'+Q[i][4];$('ex').style.display='block';$('nx').textContent=i<Q.length-1?'下一題':'看我的結果';$('nx').style.display='block';}
+$('nx').onclick=()=>{if(++i<Q.length)return show();const s=Q.length-w.length;$('qz').style.display='none';$('rs').style.display='block';$('sc').textContent=s+' / '+Q.length+' 題';$('rt').textContent=s===6?'單根 K 棒你已經看懂了，下一步是好幾根連在一起看。':s>=4?'大部分都看懂了，把錯的那幾題再看一次就好。':'剛開始看不懂很正常，先把下面的小抄記起來再練一次。';
+$('ms').style.display=w.length?'block':'none';$('ml').innerHTML=w.map(x=>'<div class="ck"><span>'+Q[x][0]+'<small>'+Q[x][4]+'</small></span></div>').join('');$('mt').textContent=s===6?'看懂 K 棒是第一步。什麼時候該買、該賣，賠了怎麼辦，還要再學。':'K 棒看不懂沒關係，我會從最基本的開始教。';scrollTo(0,0);};
+$('ag').onclick=()=>{i=0;w=[];$('qz').style.display='block';$('rs').style.display='none';show();scrollTo(0,0);};show();
+</script></body></html>
