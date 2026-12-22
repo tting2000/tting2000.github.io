@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>年終分配表｜Ting</title><meta property="og:title" content="年終分配表｜Ting"><meta name="theme-color" content="#F9E8DB">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#F9E8DB;--card:#FFFDFB;--ink:#38302D;--mute:#806F68;--ac:#BD5262;--on:#fff;--line:#F0D5CB;--fld:#FFF8F4}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif;line-height:1.7}
+.app{max-width:480px;margin:0 auto;padding:0 20px 40px}
+header{padding:32px 4px 6px;text-align:center}
+.who{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;color:var(--mute)}.who img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+h1{font-size:25px;font-weight:700;margin-top:16px;line-height:1.45;letter-spacing:.03em;}h1 em{font-style:normal;color:var(--ac)}
+.lead{margin-top:6px;font-size:14px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px}
+h2{font-size:19px;font-weight:700;color:var(--ac);margin-bottom:6px}h3{font-size:15px;font-weight:700;margin-top:18px}
+.card p{font-size:15px;margin-top:6px}.card .tip{font-size:14px;color:var(--mute);margin-top:10px}
+.big{font-size:30px;font-weight:700;color:var(--ac);text-align:center;margin:6px 0;line-height:1.35}.cen{text-align:center}
+button{font:inherit;cursor:pointer;color:var(--ink)}
+.opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px;font-size:15px}.opt b{color:var(--ac);font-size:17px}
+.bar{height:4px;background:var(--line);border-radius:4px;margin:14px 0 6px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .3s}
+.step{font-size:12px;color:var(--mute);text-align:right}.q{font-size:18px;font-weight:700;margin:10px 0 4px}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}.tags span{border:1px solid var(--ac);color:var(--ac);border-radius:20px;padding:3px 14px;font-size:14px}
+.tr{display:grid;grid-template-columns:72px 1fr auto;gap:10px;align-items:center;font-size:14px;margin-top:10px}.tr div{height:9px;background:var(--line);border-radius:8px;overflow:hidden}.tr i{display:block;height:100%;background:var(--ac);border-radius:8px;transition:width .4s}.tr em{font-style:normal;color:var(--mute);text-align:right;white-space:nowrap}
+.ch{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px}.ch.c3{grid-template-columns:repeat(3,1fr)}.ch.c4{grid-template-columns:repeat(4,1fr)}.ch button{background:var(--fld);border:1px solid var(--line);border-radius:12px;padding:10px 4px;font-size:15px}.ch .on{background:var(--ac);border-color:var(--ac);color:var(--on);font-weight:700}
+label.f{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;padding:7px 0}label.f input{width:138px;font:inherit;font-size:17px;text-align:right;color:var(--ink);background:var(--fld);border:1px solid var(--line);border-radius:10px;padding:8px 12px}input:focus{outline:2px solid var(--ac)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1.5px dashed var(--line);margin-top:10px;padding-top:12px;font-size:15px}.sum b{font-size:19px;font-weight:700;white-space:nowrap}.sum b.r{color:var(--ac)}
+.ck{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:13px 0;font-size:15px}.ck i{flex:none;width:22px;height:22px;border:1.5px solid var(--ac);border-radius:7px;margin-top:2px;font-style:normal;display:grid;place-items:center;font-size:14px;line-height:1;color:transparent}.ck.on i{background:var(--ac);color:var(--on)}.ck small{display:block;font-size:13px;color:var(--mute)}
+.say{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding:12px 0;font-size:15px}.say span{flex:1}.say button,.copy{flex:none;background:none;border:1px solid var(--ac);color:var(--ac);border-radius:10px;padding:6px 12px;font-size:13px}
+.btn{display:block;text-align:center;border-radius:16px;padding:15px;font-size:16px;font-weight:700;text-decoration:none;margin-top:20px;background:var(--ac);color:var(--on)}
+.again{display:block;margin:14px auto 0;background:none;border:0;color:var(--mute);font-size:13px;text-decoration:underline}
+footer{margin-top:24px;text-align:center;font-size:12px;color:var(--mute);line-height:1.8}</style></head><body><div class="app">
+<header><div class="who"><img src="../img/avatar-ig3.jpg" alt="">Ting｜幣圈新手助教</div><h1>年終獎金<br><em>怎麼分</em></h1><p class="lead">填 4 個數字，照順序幫你分好</p></header>
+<div class="card"><label class="f">年終獎金<input id="b" inputmode="numeric" placeholder="60,000"></label><label class="f">卡債、信貸<input id="d" inputmode="numeric" placeholder="10,000"></label><label class="f">每個月生活費<input id="e" inputmode="numeric" placeholder="20,000"></label><label class="f">現在的存款<input id="h" inputmode="numeric" placeholder="40,000"></label><h3>想留多少犒賞自己</h3><div class="ch c3" id="tr"></div></div>
+<div class="card"><h2>幫你分好了</h2><div class="sum"><span>1 還高利息的債</span><b id="o1"></b></div><div class="sum"><span>2 補緊急預備金</span><b id="o2"></b></div><div class="sum"><span>3 存起來或學投資</span><b id="o3"></b></div><div class="sum"><span>4 犒賞自己</span><b class="r" id="o4"></b></div><p class="tip" id="tx"></p><h3>比例</h3><div id="br"></div><h3 id="tp"></h3><p id="tt"></p></div>
+<div class="card" id="me" style="border:1.5px solid var(--ac)"><div style="display:flex;gap:16px;align-items:center"><img src="../img/avatar-ig3.jpg" alt="Ting" style="width:92px;height:92px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--ac)"><h2 style="margin:0;font-size:21px;line-height:1.4">存下來想學投資<br>我可以教你</h2></div><p id="mt" style="margin-top:14px"></p><p>我平常就在帶新手學投資，從加密貨幣開始教。怎麼準備資金、怎麼看漲跌、怎麼控制風險，一步一步帶你。</p><div class="tags"><span>免費</span><span>4 天</span><span>每天約 10 分鐘</span></div><a class="btn" href="https://tting2000.github.io/">免費跟 Ting 學投資</a></div>
+<div class="card"><h2>領到之後先做</h2><div id="ck"></div></div>
+<footer>緊急預備金以 3 個月生活費計算，分配僅供參考<br>內容非投資建議，投資有風險，可能虧損本金<br>Ting｜幣圈新手助教 @hst66__</footer>
+</div><script>
+const $=i=>document.getElementById(i),n=e=>+String(e.value).replace(/\D/g,'')||0,nf=x=>Math.round(x).toLocaleString('en-US'),m=x=>nf(x)+' 元';
+function money(ids,f){ids.forEach(k=>$(k).oninput=()=>{const e=$(k),x=e.value.replace(/\D/g,'').slice(0,9);e.value=x?(+x).toLocaleString('en-US'):'';f();});}
+function chips(id,a,cur,f){$(id).innerHTML=a.map((x,k)=>'<button class="'+(k===cur?'on':'')+'">'+x+'</button>').join('');[...$(id).children].forEach((e,k)=>e.onclick=()=>f(k));}
+async function cp(t,b){try{await navigator.clipboard.writeText(t);b.textContent='已複製';}catch(e){b.textContent='請長按文字複製';}setTimeout(()=>b.textContent='複製',1800);}
+function says(id,a){$(id).innerHTML=a.map(x=>'<div class="say"><span>'+x+'</span><button>複製</button></div>').join('');[...$(id).querySelectorAll('button')].forEach((b,k)=>b.onclick=()=>cp(a[k],b));}
+function checks(id,a,f){$(id).innerHTML=a.map(x=>'<button class="ck"><i>✓</i><span>'+x[0]+(x[1]?'<small>'+x[1]+'</small>':'')+'</span></button>').join('');const L=[...$(id).children],go=()=>f(L.filter(e=>e.classList.contains('on')).length,L.length);L.forEach(e=>e.onclick=()=>{e.classList.toggle('on');go();});go();}
+function bars(a){return a.map(([l,p,v])=>'<div class="tr"><span>'+l+'</span><div><i style="width:'+Math.max(2,Math.min(100,p*100))+'%"></i></div><em>'+v+'</em></div>').join('');}
+
+const P=[5,10,20];let t=1;function calc(){chips('tr',P.map(x=>x+'%'),t,k=>{t=k;calc()});const own=['b','d','e','h'].some(k=>$(k).value),[b,d,e,h]=own?['b','d','e','h'].map(k=>n($(k))):[60000,10000,20000,40000];
+const o4=Math.round(b*P[t]/100);let l=b-o4;const o1=Math.min(l,d);l-=o1;const gap=Math.max(0,e*3-h),o2=Math.min(l,gap);l-=o2;const A=[o1,o2,l,o4];A.forEach((x,k)=>$('o'+(k+1)).textContent=m(x));$('br').innerHTML=bars(['還債','預備金','存或投資','犒賞'].map((x,k)=>[x,b?A[k]/b:0,b?Math.round(A[k]/b*100)+'%':'0%']));
+$('tx').textContent=!own?'灰色數字是範例，填上你自己的就會重算':!b?'先填年終獎金':o1<d?'這次還不完，剩下的債還有 '+m(d-o1)+'，之後每個月繼續還':o2<gap?'預備金離 3 個月還差 '+m(gap-o2)+'，可以每個月慢慢補':!e?'填上每個月生活費，才算得出預備金要留多少':'債和預備金都處理好了，剩下的可以好好規劃';
+const mx=!b?-1:A.slice(0,3).indexOf(Math.max(...A.slice(0,3)));$('tp').textContent=mx<0?'你的年終性格':'你是'+['清爽重來型','安全感優先型','往前衝型'][mx];$('tt').textContent=mx<0?'上面填好，這裡會告訴你今年的重點。':['今年的重點是把債還掉。每還一筆，明年的壓力就少一點。','今年的重點是存一筆安心的錢。有了預備金，臨時有事也不用刷卡或借錢。','基礎打好了，今年可以存大一點的目標，或花時間學投資。'][mx];
+$('mt').textContent=!b?'年終還沒進來也可以先學，錢等分好再決定。':o1<d?'債還沒還完，錢先拿去還。投資可以先學，等還完再開始。':o2<gap?'預備金先補滿，這段時間可以先把投資學起來。':'第 3 份的錢先不用急著放，學會怎麼看再決定。';}
+money(['b','d','e','h'],calc);calc();checks('ck',[["入帳當天就分好","先轉到不同帳戶，比較不會亂花"],["先還利率最高的那一筆","通常是信用卡"],["犒賞自己先想好要買什麼","花在最想要的那一樣，花得安心"]],()=>{});
+</script></body></html>
