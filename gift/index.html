@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>你是哪種送禮的人｜Ting</title><meta property="og:title" content="你是哪種送禮的人｜Ting"><meta name="theme-color" content="#FBF6EA">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#FBF6EA;--card:#FBE4E2;--ink:#4A2C1A;--mute:#866A5B;--rose:#B95468;--line:#EFCFCD}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif;line-height:1.7}
+.app{max-width:480px;margin:0 auto;padding:0 20px 40px}
+header{padding:32px 4px 14px;text-align:center}
+.who{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;color:var(--mute)}
+.who img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+h1{font-size:24px;font-weight:700;margin-top:18px;line-height:1.45;letter-spacing:.03em}
+h1 em{font-style:normal;color:var(--rose)}
+.lead{margin-top:8px;font-size:14px;color:var(--mute)}
+.opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid transparent;border-radius:16px;padding:14px 16px;margin-top:10px;font:inherit;font-size:15px;cursor:pointer}
+.opt b{color:var(--rose);font-size:17px;font-weight:700}
+.opt.on{border-color:var(--rose)}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin-top:18px}
+#res{display:none}
+h2{font-size:20px;font-weight:700;color:var(--rose)}
+h3{font-size:15px;font-weight:700;margin-top:18px}
+.card p{font-size:15px;margin-top:8px}
+.note{background:var(--bg);border-radius:14px;padding:14px 16px;margin-top:10px;font-size:15px;white-space:pre-line}
+.copy{margin-top:10px;background:none;border:1px solid var(--rose);color:var(--rose);border-radius:12px;padding:9px 16px;font:inherit;font-size:14px;cursor:pointer}
+.btn{display:block;text-align:center;border-radius:16px;padding:15px;font-size:16px;font-weight:700;text-decoration:none;margin-top:20px;background:var(--rose);color:#fff}
+footer{margin-top:24px;text-align:center;font-size:12px;color:var(--mute);line-height:1.8}</style></head><body><div class="app">
+<header><div class="who"><img src="../img/avatar-ig3.jpg" alt="">Ting｜幣圈新手助教</div><h1>送她禮物<br>你通常<em>怎麼挑</em></h1><p class="lead">點你的答案，看完整解析</p></header>
+<div id="opts"></div>
+<div class="card" id="res"><h2 id="t"></h2><p id="a"></p><h3>她收到的感覺</h3><p id="b"></p><h3>這次可以這樣做</h3><p id="c"></p>
+<h3>卡片可以這樣寫</h3><div class="note" id="n"></div><button class="copy" id="cp">複製這段</button>
+<a class="btn" href="https://tting2000.github.io/">點擊更了解 Ting</a></div>
+<footer>內容僅供參考，每個人喜歡的都不一樣<br>Ting｜幣圈新手助教 @hst66__</footer>
+</div><script>
+const D=[
+{o:"直接問她要什麼",t:"A 實際型",a:"你不想送錯，乾脆問清楚，省下很多猜的時間。",b:"東西一定用得到，只是少了一點拆禮物的期待。",c:"問的時候請她給 3 個選項，最後送哪一個先不要說。她拿到喜歡的，也還有驚喜。",n:"你說的三個我都有記得。\n選了這個，因為覺得你用的時候會很開心。"},
+{o:"記下她說過想要的",t:"B 細心型",a:"她隨口講的話你有放在心上，這點很多人做不到。",b:"看到禮物的那一刻，她會先想到是哪一天跟你說的。",c:"把當時的情境寫進卡片，例如哪一天、在哪裡看到的，這份禮物會更有記憶點。",n:"那天你在店裡看了很久，最後又放回去。\n我記得，所以今天把它帶回來給你。"},
+{o:"看網路推薦",t:"C 做功課型",a:"你怕送錯，所以先查大家都送什麼，態度很認真。",b:"推薦清單上的東西不太會出錯，但她可能會覺得換誰收都可以。",c:"挑好之後，加一樣只跟你們有關的東西，像是一張合照，或她喜歡的那家甜點。",n:"我查了很久，還是想挑一個像你的。\n旁邊那張照片，是我最喜歡的一天。"},
+{o:"挑我買得起最好的",t:"D 大方型",a:"喜歡一個人就想給最好的，你的心意很直接。",b:"她會很感動，也可能擔心你花太多，下次不知道怎麼回禮。",c:"先抓一個不影響生活的預算，省下來的留給一頓飯，兩個人一起過。",n:"想給你好一點的，因為你值得。\n吃飯的地方我也訂好了，今天你只要出現就好。"}];
+const $=i=>document.getElementById(i);
+$('opts').innerHTML=D.map((d,i)=>`<button class="opt" data-i="${i}"><b>${'ABCD'[i]}</b>${d.o}</button>`).join('');
+document.querySelectorAll('.opt').forEach(e=>e.onclick=()=>{const d=D[e.dataset.i];document.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',x===e));
+for(const k of ['t','a','b','c','n'])$(k).textContent=d[k];$('cp').textContent='複製這段';$('res').style.display='block';$('res').scrollIntoView({behavior:'smooth',block:'start'});});
+$('cp').onclick=async()=>{try{await navigator.clipboard.writeText($('n').textContent);$('cp').textContent='已複製';}catch(e){const r=document.createRange();r.selectNodeContents($('n'));const s=getSelection();s.removeAllRanges();s.addRange(r);$('cp').textContent='已選取，長按複製';}};
+</script></body></html>
