@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>定期定額試算表｜Ting</title><meta property="og:title" content="定期定額試算表｜Ting"><meta name="theme-color" content="#D9BE97">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#D9BE97;--card:#F6EAD5;--ink:#26344A;--mute:#6A5B45;--ac:#2F6645;--on:#fff;--line:#DCC6A0;--fld:#FFF9EE}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif;line-height:1.7}
+.app{max-width:480px;margin:0 auto;padding:0 20px 40px}
+header{padding:32px 4px 6px;text-align:center}
+.who{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;color:var(--mute)}.who img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+h1{font-size:25px;font-weight:700;margin-top:16px;line-height:1.45;letter-spacing:.03em;font-family:"Noto Serif TC",serif;}h1 em{font-style:normal;color:var(--ac)}
+.lead{margin-top:6px;font-size:14px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px}
+h2{font-size:19px;font-weight:700;color:var(--ac);margin-bottom:6px}h3{font-size:15px;font-weight:700;margin-top:18px}
+.card p{font-size:15px;margin-top:6px}.card .tip{font-size:14px;color:var(--mute);margin-top:10px}
+.big{font-size:30px;font-weight:700;color:var(--ac);text-align:center;margin:6px 0;line-height:1.35}.cen{text-align:center}
+button{font:inherit;cursor:pointer;color:var(--ink)}
+.opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px;font-size:15px}.opt b{color:var(--ac);font-size:17px}
+.bar{height:4px;background:var(--line);border-radius:4px;margin:14px 0 6px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .3s}
+.step{font-size:12px;color:var(--mute);text-align:right}.q{font-size:18px;font-weight:700;margin:10px 0 4px}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}.tags span{border:1px solid var(--ac);color:var(--ac);border-radius:20px;padding:3px 14px;font-size:14px}
+.tr{display:grid;grid-template-columns:72px 1fr auto;gap:10px;align-items:center;font-size:14px;margin-top:10px}.tr div{height:9px;background:var(--line);border-radius:8px;overflow:hidden}.tr i{display:block;height:100%;background:var(--ac);border-radius:8px;transition:width .4s}.tr em{font-style:normal;color:var(--mute);text-align:right;white-space:nowrap}
+.ch{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px}.ch.c3{grid-template-columns:repeat(3,1fr)}.ch.c4{grid-template-columns:repeat(4,1fr)}.ch button{background:var(--fld);border:1px solid var(--line);border-radius:12px;padding:10px 4px;font-size:15px}.ch .on{background:var(--ac);border-color:var(--ac);color:var(--on);font-weight:700}
+label.f{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;padding:7px 0}label.f input{width:138px;font:inherit;font-size:17px;text-align:right;color:var(--ink);background:var(--fld);border:1px solid var(--line);border-radius:10px;padding:8px 12px}input:focus{outline:2px solid var(--ac)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1.5px dashed var(--line);margin-top:10px;padding-top:12px;font-size:15px}.sum b{font-size:19px;font-weight:700;white-space:nowrap}.sum b.r{color:var(--ac)}
+.ck{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:13px 0;font-size:15px}.ck i{flex:none;width:22px;height:22px;border:1.5px solid var(--ac);border-radius:7px;margin-top:2px;font-style:normal;display:grid;place-items:center;font-size:14px;line-height:1;color:transparent}.ck.on i{background:var(--ac);color:var(--on)}.ck small{display:block;font-size:13px;color:var(--mute)}
+.say{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding:12px 0;font-size:15px}.say span{flex:1}.say button,.copy{flex:none;background:none;border:1px solid var(--ac);color:var(--ac);border-radius:10px;padding:6px 12px;font-size:13px}
+.btn{display:block;text-align:center;border-radius:16px;padding:15px;font-size:16px;font-weight:700;text-decoration:none;margin-top:20px;background:var(--ac);color:var(--on)}
+.again{display:block;margin:14px auto 0;background:none;border:0;color:var(--mute);font-size:13px;text-decoration:underline}
+footer{margin-top:24px;text-align:center;font-size:12px;color:var(--mute);line-height:1.8}</style></head><body><div class="app">
+<header><div class="who"><img src="../img/avatar-ig3.jpg" alt="">Ting｜幣圈新手助教</div><h1>每個月買，跟一次買<br><em>差多少</em></h1><p class="lead">換不同的走勢，看哪一種比較好</p></header>
+<div class="card"><label class="f">每個月買<input id="p" inputmode="numeric" placeholder="3,000"></label><p class="tip" id="tp"></p><h3>這一年的價格走勢</h3><div class="ch" id="sc"></div><div id="g" style="margin-top:14px"></div><p class="tip">圓點是每個月買的時候，虛線是每月買的平均成本。</p></div>
+<div class="card"><h2 id="h"></h2><div class="sum"><span>每個月買，一年後</span><b class="r" id="a1"></b></div><div class="sum"><span>一次買，一年後</span><b id="a2"></b></div><div class="sum"><span>每月買的平均成本</span><b id="c1"></b></div><div class="sum"><span>一次買的成本</span><b>100 元</b></div><p id="tx" style="margin-top:12px"></p></div>
+<div class="card" id="me" style="border:1.5px solid var(--ac)"><div style="display:flex;gap:16px;align-items:center"><img src="../img/avatar-ig3.jpg" alt="Ting" style="width:92px;height:92px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--ac)"><h2 style="margin:0;font-size:21px;line-height:1.4">想學怎麼開始買<br>我可以教你</h2></div><p id="mt" style="margin-top:14px"></p><p>我平常就在帶新手學投資，從加密貨幣開始教。怎麼準備資金、怎麼看漲跌、怎麼控制風險，一步一步帶你。</p><div class="tags"><span>免費</span><span>4 天</span><span>每天約 10 分鐘</span></div><a class="btn" href="https://tting2000.github.io/">免費跟 Ting 學投資</a></div>
+<div class="card"><h2>適不適合你</h2><div id="ck"></div><p id="ct" class="tip"></p></div>
+<footer>價格走勢是假設的例子，起始價格設為 100 元，不含手續費和稅<br>內容為教學分享，非投資建議。投資有風險，可能虧損本金<br>Ting｜幣圈新手助教 @hst66__</footer>
+</div><script>
+const $=i=>document.getElementById(i),n=e=>+String(e.value).replace(/\D/g,'')||0,nf=x=>Math.round(x).toLocaleString('en-US'),m=x=>nf(x)+' 元';
+function money(ids,f){ids.forEach(k=>$(k).oninput=()=>{const e=$(k),x=e.value.replace(/\D/g,'').slice(0,9);e.value=x?(+x).toLocaleString('en-US'):'';f();});}
+function chips(id,a,cur,f){$(id).innerHTML=a.map((x,k)=>'<button class="'+(k===cur?'on':'')+'">'+x+'</button>').join('');[...$(id).children].forEach((e,k)=>e.onclick=()=>f(k));}
+async function cp(t,b){try{await navigator.clipboard.writeText(t);b.textContent='已複製';}catch(e){b.textContent='請長按文字複製';}setTimeout(()=>b.textContent='複製',1800);}
+function says(id,a){$(id).innerHTML=a.map(x=>'<div class="say"><span>'+x+'</span><button>複製</button></div>').join('');[...$(id).querySelectorAll('button')].forEach((b,k)=>b.onclick=()=>cp(a[k],b));}
+function checks(id,a,f){$(id).innerHTML=a.map(x=>'<button class="ck"><i>✓</i><span>'+x[0]+(x[1]?'<small>'+x[1]+'</small>':'')+'</span></button>').join('');const L=[...$(id).children],go=()=>f(L.filter(e=>e.classList.contains('on')).length,L.length);L.forEach(e=>e.onclick=()=>{e.classList.toggle('on');go();});go();}
+function bars(a){return a.map(([l,p,v])=>'<div class="tr"><span>'+l+'</span><div><i style="width:'+Math.max(2,Math.min(100,p*100))+'%"></i></div><em>'+v+'</em></div>').join('');}
+
+const P=[['一路往上',[100,104,108,112,116,120,124,128,132,136,140,144,148],'價格一路往上，一次買的成本最低，賺得比較多。不過事前沒有人知道會一路漲。'],['先跌再漲',[100,92,84,76,70,66,70,76,84,92,100,106,110],'跌的時候每個月繼續買，買到比較多，成本就降下來了。'],['上上下下',[100,110,94,108,90,104,88,106,92,108,96,104,100],'價格繞一圈回到原點，每個月買的成本會比較平均。'],['一路往下',[100,96,92,88,84,80,76,72,68,64,60,56,52],'兩種都賠。每個月買賠得比較少，但是選到一直跌的東西，買再久也沒有用。']];let k=1;
+function calc(){chips('sc',P.map(x=>x[0]),k,z=>{k=z;calc()});const m0=$('p').value?n($('p')):3000,a=P[k][1],T=m0*12,un=a.slice(0,12).reduce((s,x)=>s+1/x,0),avg=12/un,v1=m0*un*a[12],v2=T*a[12]/100,d=x=>{const e=Math.round(x)-T;return e?(e>0?'賺 ':'賠 ')+m(Math.abs(e)):'不賺不賠';};
+$('tp').textContent='一年一共放 '+m(T)+'，一次買就是第一個月全部放進去';const X=i=>14+i*24.3,lo=Math.min(...a),hi=Math.max(...a),Y=v=>140-(v-lo)/(hi-lo)*120;
+$('g').innerHTML='<svg viewBox="0 0 320 160" style="width:100%"><line x1="10" x2="310" y1="'+Y(avg)+'" y2="'+Y(avg)+'" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="5 5"/><polyline points="'+a.map((v,i)=>X(i)+','+Y(v)).join(' ')+'" fill="none" stroke="var(--ac)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>'+a.slice(0,12).map((v,i)=>'<circle cx="'+X(i)+'" cy="'+Y(v)+'" r="4.5" fill="var(--card)" stroke="var(--ac)" stroke-width="2.5"/>').join('')+'</svg>';
+const z=Math.round(v1)-Math.round(v2);$('h').textContent=!m0?'先填每個月買多少':z>0?'這次每個月買比較好':'這次一次買比較好';$('a1').innerHTML=m(v1)+'<small style="display:block;font-size:13px;font-weight:400;text-align:right">'+d(v1)+'</small>';$('a2').innerHTML=m(v2)+'<small style="display:block;font-size:13px;font-weight:400;text-align:right">'+d(v2)+'</small>';$('c1').textContent=avg.toFixed(1)+' 元';$('tx').textContent=P[k][2];
+$('mt').textContent='怎麼買只是方法，買什麼更重要。先學會怎麼挑、怎麼看風險，再開始每個月買。';}
+money(['p'],calc);calc();checks('ck',[["每個月有固定收入",""],["平常沒有時間看盤",""],["這筆錢好幾年都用不到",""],["已經有緊急預備金","3～6 個月的生活費"]],(c,t)=>{$('ct').textContent=c===t?'四個都有，定期定額滿適合你的。':c?'還有 '+(t-c)+' 個沒打勾，先把那幾項準備好。':'有符合的就打勾。';});
+</script></body></html>

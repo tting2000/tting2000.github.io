@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ETF 試算表｜Ting</title><meta property="og:title" content="ETF 試算表｜Ting"><meta name="theme-color" content="#D9BE97">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#D9BE97;--card:#F6EAD5;--ink:#26344A;--mute:#6A5B45;--ac:#9A4517;--on:#fff;--line:#DCC6A0;--fld:#FFF9EE}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif;line-height:1.7}
+.app{max-width:480px;margin:0 auto;padding:0 20px 40px}
+header{padding:32px 4px 6px;text-align:center}
+.who{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;color:var(--mute)}.who img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+h1{font-size:25px;font-weight:700;margin-top:16px;line-height:1.45;letter-spacing:.03em;font-family:"Noto Serif TC",serif;}h1 em{font-style:normal;color:var(--ac)}
+.lead{margin-top:6px;font-size:14px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px}
+h2{font-size:19px;font-weight:700;color:var(--ac);margin-bottom:6px}h3{font-size:15px;font-weight:700;margin-top:18px}
+.card p{font-size:15px;margin-top:6px}.card .tip{font-size:14px;color:var(--mute);margin-top:10px}
+.big{font-size:30px;font-weight:700;color:var(--ac);text-align:center;margin:6px 0;line-height:1.35}.cen{text-align:center}
+button{font:inherit;cursor:pointer;color:var(--ink)}
+.opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px;font-size:15px}.opt b{color:var(--ac);font-size:17px}
+.bar{height:4px;background:var(--line);border-radius:4px;margin:14px 0 6px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .3s}
+.step{font-size:12px;color:var(--mute);text-align:right}.q{font-size:18px;font-weight:700;margin:10px 0 4px}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}.tags span{border:1px solid var(--ac);color:var(--ac);border-radius:20px;padding:3px 14px;font-size:14px}
+.tr{display:grid;grid-template-columns:72px 1fr auto;gap:10px;align-items:center;font-size:14px;margin-top:10px}.tr div{height:9px;background:var(--line);border-radius:8px;overflow:hidden}.tr i{display:block;height:100%;background:var(--ac);border-radius:8px;transition:width .4s}.tr em{font-style:normal;color:var(--mute);text-align:right;white-space:nowrap}
+.ch{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px}.ch.c3{grid-template-columns:repeat(3,1fr)}.ch.c4{grid-template-columns:repeat(4,1fr)}.ch button{background:var(--fld);border:1px solid var(--line);border-radius:12px;padding:10px 4px;font-size:15px}.ch .on{background:var(--ac);border-color:var(--ac);color:var(--on);font-weight:700}
+label.f{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;padding:7px 0}label.f input{width:138px;font:inherit;font-size:17px;text-align:right;color:var(--ink);background:var(--fld);border:1px solid var(--line);border-radius:10px;padding:8px 12px}input:focus{outline:2px solid var(--ac)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1.5px dashed var(--line);margin-top:10px;padding-top:12px;font-size:15px}.sum b{font-size:19px;font-weight:700;white-space:nowrap}.sum b.r{color:var(--ac)}
+.ck{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:13px 0;font-size:15px}.ck i{flex:none;width:22px;height:22px;border:1.5px solid var(--ac);border-radius:7px;margin-top:2px;font-style:normal;display:grid;place-items:center;font-size:14px;line-height:1;color:transparent}.ck.on i{background:var(--ac);color:var(--on)}.ck small{display:block;font-size:13px;color:var(--mute)}
+.say{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding:12px 0;font-size:15px}.say span{flex:1}.say button,.copy{flex:none;background:none;border:1px solid var(--ac);color:var(--ac);border-radius:10px;padding:6px 12px;font-size:13px}
+.btn{display:block;text-align:center;border-radius:16px;padding:15px;font-size:16px;font-weight:700;text-decoration:none;margin-top:20px;background:var(--ac);color:var(--on)}
+.again{display:block;margin:14px auto 0;background:none;border:0;color:var(--mute);font-size:13px;text-decoration:underline}
+footer{margin-top:24px;text-align:center;font-size:12px;color:var(--mute);line-height:1.8}</style></head><body><div class="app">
+<header><div class="who"><img src="../img/avatar-ig3.jpg" alt="">Ting｜幣圈新手助教</div><h1>一籃跟一顆<br><em>壞掉差多少</em></h1><p class="lead">同樣的錢，買一家公司跟買一籃比比看</p></header>
+<div class="card"><label class="f">放進去的錢<input id="a" inputmode="numeric" placeholder="10,000"></label><h3>籃子裡有幾家公司</h3><div class="ch c3" id="n1"></div><h3>有幾家出問題</h3><div class="ch c3" id="n2"></div><h3>出問題的公司跌多少</h3><div class="ch c3" id="n3"></div></div>
+<div class="card"><h2 id="h"></h2><div id="g" style="display:flex;flex-wrap:wrap;gap:7px;justify-content:center;margin:14px 0"></div><div class="sum"><span>買一籃，剩</span><b class="r" id="v1"></b></div><div class="sum"><span>只買到出問題的那家，剩</span><b id="v2"></b></div><h3>剩多少</h3><div id="br"></div><p id="tx" style="margin-top:12px"></p></div>
+<div class="card"><h2>管理費會扣多少</h2><label class="f">每年的費用（%）<input id="f" inputmode="decimal" placeholder="0.5"></label><div class="sum"><span>一年大約</span><b id="f1"></b></div><div class="sum"><span>放 10 年大約</span><b class="r" id="f2"></b></div><p class="tip">用價格不變來估算。0.5% 是範例，每一檔都不一樣，買之前先查。</p></div>
+<div class="card" id="me" style="border:1.5px solid var(--ac)"><div style="display:flex;gap:16px;align-items:center"><img src="../img/avatar-ig3.jpg" alt="Ting" style="width:92px;height:92px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--ac)"><h2 style="margin:0;font-size:21px;line-height:1.4">想學怎麼挑、怎麼看<br>我可以教你</h2></div><p id="mt" style="margin-top:14px"></p><p>我平常就在帶新手學投資，從加密貨幣開始教。怎麼準備資金、怎麼看漲跌、怎麼控制風險，一步一步帶你。</p><div class="tags"><span>免費</span><span>4 天</span><span>每天約 10 分鐘</span></div><a class="btn" href="https://tting2000.github.io/">免費跟 Ting 學投資</a></div>
+<div class="card"><h2>買 ETF 之前先看</h2><div id="ck"></div></div>
+<footer>假設每家公司占的比例一樣，實際的 ETF 大公司占比通常比較高，影響會更大<br>內容為教學分享，非投資建議。投資有風險，可能虧損本金<br>Ting｜幣圈新手助教 @hst66__</footer>
+</div><script>
+const $=i=>document.getElementById(i),n=e=>+String(e.value).replace(/\D/g,'')||0,nf=x=>Math.round(x).toLocaleString('en-US'),m=x=>nf(x)+' 元';
+function money(ids,f){ids.forEach(k=>$(k).oninput=()=>{const e=$(k),x=e.value.replace(/\D/g,'').slice(0,9);e.value=x?(+x).toLocaleString('en-US'):'';f();});}
+function chips(id,a,cur,f){$(id).innerHTML=a.map((x,k)=>'<button class="'+(k===cur?'on':'')+'">'+x+'</button>').join('');[...$(id).children].forEach((e,k)=>e.onclick=()=>f(k));}
+async function cp(t,b){try{await navigator.clipboard.writeText(t);b.textContent='已複製';}catch(e){b.textContent='請長按文字複製';}setTimeout(()=>b.textContent='複製',1800);}
+function says(id,a){$(id).innerHTML=a.map(x=>'<div class="say"><span>'+x+'</span><button>複製</button></div>').join('');[...$(id).querySelectorAll('button')].forEach((b,k)=>b.onclick=()=>cp(a[k],b));}
+function checks(id,a,f){$(id).innerHTML=a.map(x=>'<button class="ck"><i>✓</i><span>'+x[0]+(x[1]?'<small>'+x[1]+'</small>':'')+'</span></button>').join('');const L=[...$(id).children],go=()=>f(L.filter(e=>e.classList.contains('on')).length,L.length);L.forEach(e=>e.onclick=()=>{e.classList.toggle('on');go();});go();}
+function bars(a){return a.map(([l,p,v])=>'<div class="tr"><span>'+l+'</span><div><i style="width:'+Math.max(2,Math.min(100,p*100))+'%"></i></div><em>'+v+'</em></div>').join('');}
+
+const A=[10,30,50],D0=[20,50,100];let x=1,y=0,z=1;
+function calc(){chips('n1',A.map(v=>v+' 家'),x,q=>{x=q;calc()});chips('n2',['1 家','3 家','全部'],y,q=>{y=q;calc()});chips('n3',['跌 20%','跌 50%','跌到 0'],z,q=>{z=q;calc()});const a=$('a').value?n($('a')):10000,N=A[x],k=[1,3,N][y],d=D0[z]/100,r1=1-d*k/N,r2=1-d,pc=v=>(v*100).toFixed(1).replace('.0','')+'%';
+$('h').textContent=y===2?'整個市場一起跌':N+' 家裡面，'+k+' 家出問題';$('g').innerHTML=Array.from({length:N},(q,i)=>'<i style="width:20px;height:20px;border-radius:50%;'+(i<k?'background:none;border:2px dashed var(--mute)':'background:var(--ac)')+'"></i>').join('');
+$('v1').textContent=m(a*r1);$('v2').textContent=m(a*r2);$('br').innerHTML=bars([['一籃',r1,pc(r1)],['一顆',r2,pc(r2)]]);$('tx').textContent=y===2?'整個市場一起跌的時候，整籃也會跟著跌，一籃跟一顆一樣。':'整籃少了 '+pc(1-r1)+'，只買那一家的話少了 '+pc(d)+'。反過來，那一家大漲的時候，整籃也只會漲一點點。';
+const fr=parseFloat($('f').value),f=Math.min(100,isNaN(fr)?.5:fr)/100;$('f1').textContent=m(a*f);$('f2').textContent=m(a*(1-(1-f)**10));$('mt').textContent='一籃可以分散風險，還是有可能會賠。先學會看裡面裝了什麼，再決定要不要買。';}
+money(['a'],calc);$('f').oninput=()=>{const e=$('f');e.value=e.value.replace(/[^\d.]/g,'').slice(0,5);calc();};calc();
+checks('ck',[["裡面裝了哪些公司","前 10 大占多少"],["每年的費用是多少","管理費、保管費都要看"],["追蹤的是什麼","整個市場，還是單一產業"],["單一產業的風險比較集中","同一個產業容易一起跌"]],()=>{});
+</script></body></html>

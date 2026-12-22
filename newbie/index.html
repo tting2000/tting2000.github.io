@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新手性格測驗｜Ting</title><meta property="og:title" content="新手性格測驗｜Ting"><meta name="theme-color" content="#D9BE97">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#D9BE97;--card:#F6EAD5;--ink:#26344A;--mute:#6A5B45;--ac:#2B5580;--on:#fff;--line:#DCC6A0;--fld:#FFF9EE}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",sans-serif;line-height:1.7}
+.app{max-width:480px;margin:0 auto;padding:0 20px 40px}
+header{padding:32px 4px 6px;text-align:center}
+.who{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;color:var(--mute)}.who img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+h1{font-size:25px;font-weight:700;margin-top:16px;line-height:1.45;letter-spacing:.03em;font-family:"Noto Serif TC",serif;}h1 em{font-style:normal;color:var(--ac)}
+.lead{margin-top:6px;font-size:14px;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin-top:16px}
+h2{font-size:19px;font-weight:700;color:var(--ac);margin-bottom:6px}h3{font-size:15px;font-weight:700;margin-top:18px}
+.card p{font-size:15px;margin-top:6px}.card .tip{font-size:14px;color:var(--mute);margin-top:10px}
+.big{font-size:30px;font-weight:700;color:var(--ac);text-align:center;margin:6px 0;line-height:1.35}.cen{text-align:center}
+button{font:inherit;cursor:pointer;color:var(--ink)}
+.opt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;margin-top:10px;font-size:15px}.opt b{color:var(--ac);font-size:17px}
+.bar{height:4px;background:var(--line);border-radius:4px;margin:14px 0 6px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--ac);transition:width .3s}
+.step{font-size:12px;color:var(--mute);text-align:right}.q{font-size:18px;font-weight:700;margin:10px 0 4px}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}.tags span{border:1px solid var(--ac);color:var(--ac);border-radius:20px;padding:3px 14px;font-size:14px}
+.tr{display:grid;grid-template-columns:72px 1fr auto;gap:10px;align-items:center;font-size:14px;margin-top:10px}.tr div{height:9px;background:var(--line);border-radius:8px;overflow:hidden}.tr i{display:block;height:100%;background:var(--ac);border-radius:8px;transition:width .4s}.tr em{font-style:normal;color:var(--mute);text-align:right;white-space:nowrap}
+.ch{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px}.ch.c3{grid-template-columns:repeat(3,1fr)}.ch.c4{grid-template-columns:repeat(4,1fr)}.ch button{background:var(--fld);border:1px solid var(--line);border-radius:12px;padding:10px 4px;font-size:15px}.ch .on{background:var(--ac);border-color:var(--ac);color:var(--on);font-weight:700}
+label.f{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;padding:7px 0}label.f input{width:138px;font:inherit;font-size:17px;text-align:right;color:var(--ink);background:var(--fld);border:1px solid var(--line);border-radius:10px;padding:8px 12px}input:focus{outline:2px solid var(--ac)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-top:1.5px dashed var(--line);margin-top:10px;padding-top:12px;font-size:15px}.sum b{font-size:19px;font-weight:700;white-space:nowrap}.sum b.r{color:var(--ac)}
+.ck{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:13px 0;font-size:15px}.ck i{flex:none;width:22px;height:22px;border:1.5px solid var(--ac);border-radius:7px;margin-top:2px;font-style:normal;display:grid;place-items:center;font-size:14px;line-height:1;color:transparent}.ck.on i{background:var(--ac);color:var(--on)}.ck small{display:block;font-size:13px;color:var(--mute)}
+.say{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding:12px 0;font-size:15px}.say span{flex:1}.say button,.copy{flex:none;background:none;border:1px solid var(--ac);color:var(--ac);border-radius:10px;padding:6px 12px;font-size:13px}
+.btn{display:block;text-align:center;border-radius:16px;padding:15px;font-size:16px;font-weight:700;text-decoration:none;margin-top:20px;background:var(--ac);color:var(--on)}
+.again{display:block;margin:14px auto 0;background:none;border:0;color:var(--mute);font-size:13px;text-decoration:underline}
+footer{margin-top:24px;text-align:center;font-size:12px;color:var(--mute);line-height:1.8}</style></head><body><div class="app">
+<header><div class="who"><img src="../img/avatar-ig3.jpg" alt="">Ting｜幣圈新手助教</div><h1>你是<br><em>哪一種投資新手</em></h1><p class="lead">6 題，選最像你的</p></header>
+<div class="card" id="qz"><div class="step" id="st"></div><div class="bar"><i id="br"></i></div><div class="q" id="q"></div><div id="op"></div></div>
+<div id="rs" style="display:none"><div class="card cen"><p>你是</p><div class="big" id="v"></div><p id="tx"></p><div class="tags" id="tg"></div></div><div class="card"><h2>你的優點</h2><p id="gd"></p><h2 style="margin-top:18px">容易犯的錯</h2><p id="bd"></p></div><div class="card"><h2>你可以先做這 3 件事</h2><div id="ck"></div></div><div class="card"><h2>你的性格比例</h2><div id="ba"></div></div><div class="card" id="me" style="border:1.5px solid var(--ac)"><div style="display:flex;gap:16px;align-items:center"><img src="../img/avatar-ig3.jpg" alt="Ting" style="width:92px;height:92px;border-radius:50%;object-fit:cover;flex:none;border:2px solid var(--ac)"><h2 style="margin:0;font-size:21px;line-height:1.4">適合你的學法<br>我可以教你</h2></div><p id="mt" style="margin-top:14px"></p><p>我平常就在帶新手學投資，從加密貨幣開始教。怎麼準備資金、怎麼看漲跌、怎麼控制風險，一步一步帶你。</p><div class="tags"><span>免費</span><span>4 天</span><span>每天約 10 分鐘</span></div><a class="btn" href="https://tting2000.github.io/">免費跟 Ting 學投資</a></div><button class="again" id="ag">再測一次</button></div>
+<footer>測驗僅供參考，不代表你適合或不適合投資<br>內容為教學分享，非投資建議。投資有風險，可能虧損本金<br>Ting｜幣圈新手助教 @hst66__</footer>
+</div><script>
+const $=i=>document.getElementById(i),n=e=>+String(e.value).replace(/\D/g,'')||0,nf=x=>Math.round(x).toLocaleString('en-US'),m=x=>nf(x)+' 元';
+function money(ids,f){ids.forEach(k=>$(k).oninput=()=>{const e=$(k),x=e.value.replace(/\D/g,'').slice(0,9);e.value=x?(+x).toLocaleString('en-US'):'';f();});}
+function chips(id,a,cur,f){$(id).innerHTML=a.map((x,k)=>'<button class="'+(k===cur?'on':'')+'">'+x+'</button>').join('');[...$(id).children].forEach((e,k)=>e.onclick=()=>f(k));}
+async function cp(t,b){try{await navigator.clipboard.writeText(t);b.textContent='已複製';}catch(e){b.textContent='請長按文字複製';}setTimeout(()=>b.textContent='複製',1800);}
+function says(id,a){$(id).innerHTML=a.map(x=>'<div class="say"><span>'+x+'</span><button>複製</button></div>').join('');[...$(id).querySelectorAll('button')].forEach((b,k)=>b.onclick=()=>cp(a[k],b));}
+function checks(id,a,f){$(id).innerHTML=a.map(x=>'<button class="ck"><i>✓</i><span>'+x[0]+(x[1]?'<small>'+x[1]+'</small>':'')+'</span></button>').join('');const L=[...$(id).children],go=()=>f(L.filter(e=>e.classList.contains('on')).length,L.length);L.forEach(e=>e.onclick=()=>{e.classList.toggle('on');go();});go();}
+function bars(a){return a.map(([l,p,v])=>'<div class="tr"><span>'+l+'</span><div><i style="width:'+Math.max(2,Math.min(100,p*100))+'%"></i></div><em>'+v+'</em></div>').join('');}
+
+const Q=[['朋友說他最近買一個東西賺了，你會？',['馬上問他買什麼，跟著買','先問清楚，再想想要放多少','查很多資料，查完還是沒買','聽聽就好，先看自己的計畫']],['你有一筆 3 萬元的閒錢，你會？',['看現在什麼最紅就放什麼','覺得機會來了，一次全部放進去','先放著，怕選錯','分成幾份，慢慢放']],['剛買就跌了 10%，你會？',['到處問別人該怎麼辦','再多放一點，想快點賺回來','很後悔，早知道不要買','照原本想好的做']],['你怎麼決定什麼時候賣？',['看別人賣了沒','賺夠多再說，沒想過','還沒買過，想不到這裡','買之前就先想好']],['你平常怎麼買東西？',['看到大家推薦就下單','喜歡就買，不太考慮','比價比很久，最後沒買','先列需要的，再看預算']],['你覺得自己最需要什麼？',['有自己的判斷','控制一次放多少','跨出第一步','學更多看盤的方法']]];
+const R=[['跟風型','別人說好，你就很容易心動。',['行動快','容易被影響'],'你對新的東西有興趣，也願意嘗試，學起來會很快。','聽別人報牌就買。漲了不知道什麼時候賣，跌了也不知道為什麼跌。',[['買之前用自己的話講一次','它是什麼、會怎麼賠'],['講不出來就先不要買','等 3 天再決定也不晚'],['少看喊單的群組','別人賺多少，跟你沒有關係']],'你缺的是自己的判斷。先學會怎麼看，就不用一直問別人。'],
+['衝刺型','看到機會就想全部放進去。',['有膽量','放得太快'],'你敢做決定，不會一直猶豫。','一次全部放進去，剛買就跌，手上就沒有錢可以調整。',[['把錢分成幾份','每個月放一份'],['先想好賠多少就停','寫下來，不要靠感覺'],['不要借錢投資','賠了還是要還，還要多付利息']],'你缺的是控制放多少。先學會控制風險，再來想賺多少。'],
+['觀望型','資料看了很多，還沒有開始。',['很謹慎','想得太多'],'你不容易被騙，也不會亂花錢。','一直等最好的時間點，等到最後什麼都沒學到。',[['先學，不用急著放錢','看懂了再決定'],['先看懂一種就好','不用一次全部學完'],['真的要開始，從小金額試','少到賠掉也不影響生活']],'你缺的是第一步。可以先跟著學，不用急著放錢。'],
+['計畫型','會先想好再動手。',['有紀律','還可以學更多'],'你會分批、會設定停損，這是很多新手沒有的習慣。','計畫訂好就很少檢查，買的東西變了也沒發現。',[['固定時間檢查一次','例如每個月看一次'],['把買的理由寫下來','理由不在了就重新想'],['學怎麼看懂走勢','讓計畫更準']],'你的基礎很好，接下來可以學怎麼看漲跌、怎麼調整。']];
+let i=0,s=[0,0,0,0],last=0;
+function show(){$('st').textContent=(i+1)+' / '+Q.length;$('br').style.width=i/Q.length*100+'%';$('q').textContent=Q[i][0];$('op').innerHTML=Q[i][1].map((o,k)=>'<button class="opt"><b>'+'ABCD'[k]+'</b>'+o+'</button>').join('');[...$('op').children].forEach((e,k)=>e.onclick=()=>{s[k]++;last=k;if(++i<Q.length)show();else done();});}
+function done(){const mx=Math.max(...s),b=s[last]===mx?last:s.indexOf(mx),r=R[b];$('qz').style.display='none';$('rs').style.display='block';$('v').textContent=r[0];$('tx').textContent=r[1];$('tg').innerHTML=r[2].map(x=>'<span>'+x+'</span>').join('');$('gd').textContent=r[3];$('bd').textContent=r[4];checks('ck',r[5],()=>{});$('mt').textContent=r[6];$('ba').innerHTML=bars(R.map((x,k)=>[x[0],s[k]/6,Math.round(s[k]/6*100)+'%']));scrollTo(0,0);}
+$('ag').onclick=()=>{i=0;s=[0,0,0,0];$('qz').style.display='block';$('rs').style.display='none';show();scrollTo(0,0);};show();
+</script></body></html>
